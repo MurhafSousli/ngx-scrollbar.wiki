@@ -1,4 +1,4 @@
-To use `NgScrollbar` component functions, you will need to get the component reference from the template. this can be done using the `@ViewChild` decorator
+To use `NgScrollbar` scroll event, you will need to get the component reference from the template. this can be done using the `@ViewChild` decorator
 
 **Example:** Subscribe to the scroll event
 
@@ -13,7 +13,9 @@ ngAfterViewInit() {
  > Note: in order to avoid hitting change detection for every scroll event, all of the events emitted from this stream will be run outside the Angular zone. If you need to update any data bindings as a result of a scroll event, you have to run the callback using `NgZone.run`.
 
 
-**Example:** Change header font size on scroll event
+## Example:
+
+Change the header font size on scroll event
 
 ```ts
 @Component({
