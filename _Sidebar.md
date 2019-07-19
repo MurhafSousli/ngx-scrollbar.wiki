@@ -1,5 +1,5 @@
 - [Live Demo](https://MurhafSousli.github.io/ngx-scrollbar/)
-- [Quick Start](#quick-start)
+- [Quick Start](Quick-Start)
 - [Options](#options)
 - [Styling](#styling)
 - [Scroll Event](#scroll-event)
