@@ -1,6 +1,4 @@
 The `scrollViewport` directive allows you to set use custom viewport element in your template.
-
- > Note: `scrollViewport` directive must be used on a direct child of `<ng-scrollbar>`
  
 ### Basic usage
 
@@ -14,7 +12,9 @@ The `scrollViewport` directive allows you to set use custom viewport element in 
 </ng-scrollbar>
 ```
 
-It is highly recommended to use an inner child wrapper under the custom viewport like `.content-wrapper` element, to make it possible for the resize sensor to observe the content changes and update the UI.
+> **NOTE**: `scrollViewport` directive must be used on the direct child of `<ng-scrollbar>`
+
+> **NOTE**: When using `scrollViewport` directive on an element, It is recommended that the viewport element has one and only once child element that acts as a content wrapper _like `.content-wrapper` in the above example_, this content wrapper is needed if you are using the `ResizeSensor` which observes content changes and updates the UI accordingly.
 
 ### Integrate with [CDK VirtualScroll](https://material.angular.io/cdk/scrolling/overview#virtual-scrolling).
 
@@ -30,10 +30,12 @@ It is highly recommended to use an inner child wrapper under the custom viewport
 
 ```html
 <ng-scrollbar>
-  <mat-list infiniteScroll [scrollWindow]="false" scrollViewport>
-    <mat-list-item class="example-item" *ngFor="let i of array">
-      {{ i }}
-    </mat-list-item>
-  </mat-list>
+  <div infiniteScroll [scrollWindow]="false" scrollViewport>
+    <mat-list>
+      <mat-list-item class="example-item" *ngFor="let i of array">
+        {{ i }}
+      </mat-list-item>
+    </mat-list>
+  </div>
 </ng-scrollbar>
 ```
