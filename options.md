@@ -1,4 +1,4 @@
-NgScrollbar component inputs
+## NgScrollbar component inputs
 
 | Name                       | Default value   | Description                                                           |
 | -------------------------- | --------------- | --------------------------------------------------------------------- |
