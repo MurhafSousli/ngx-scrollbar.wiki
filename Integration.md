@@ -14,7 +14,7 @@ The `scrollViewport` directive allows you to set use custom viewport element in 
 
 > **NOTE**: `scrollViewport` directive must be used on the direct child of `<ng-scrollbar>`
 
-> **NOTE**: When using `scrollViewport` directive on an element, It is recommended that the viewport element has one and only once child element that acts as a content wrapper _like `.content-wrapper` in the above example_, this content wrapper is needed if you are using the `ResizeSensor` which observes content changes and updates the UI accordingly.
+> **NOTE**: When using `scrollViewport` directive on an element, It is recommended that the viewport element has one and only once child element that acts as a content wrapper _(like `.content-wrapper` in the above example)_, this content wrapper is needed if you are using the `ResizeSensor` which observes content changes and updates the UI accordingly.
 
 ### Integrate with [CDK VirtualScroll](https://material.angular.io/cdk/scrolling/overview#virtual-scrolling).
 
