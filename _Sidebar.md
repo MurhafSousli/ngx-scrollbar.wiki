@@ -3,7 +3,7 @@
 - [Options](options)
 - [Styling](styling)
 - [Scroll Event](scroll-event)
-- [Scroll Functions](scrollto-functions)
+- [ScrollTo Functions](scrollto-functions)
 - [Update Scrollbars Manually](manual-update)
 - [Sensors Feature](sensors)
 - [Integration](integration)
