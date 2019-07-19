@@ -3,7 +3,7 @@ To use `NgScrollbar` scroll event, you will need to get the component reference 
 **Example:** Subscribe to the scroll event
 
 ```ts
-@ViewChild(NgScrollbar) scrollbarRef: NgScrollbar;
+@ViewChild(NgScrollbar, { static: true }) scrollbarRef: NgScrollbar;
 
 ngAfterViewInit() {
   this.scrollbarRef.scrollable.scrolled.subscribe(e => console.log(e));
@@ -38,7 +38,7 @@ export class PageTitleComponent {
   scrollSubscription = Subscription.EMPTY;
 
   // Get scrollbar component reference
-  @ViewChild(NgScrollbar) scrollbarRef: NgScrollbar;
+  @ViewChild(NgScrollbar, { static: true }) scrollbarRef: NgScrollbar;
   
   constructor(private zone: NgZone) {
   }
