@@ -5,7 +5,7 @@ However, there are times when you are running the code outside angular zone and 
 ```ts
 @ViewChild(NgScrollbar, { static: true }) ngScrollbar: NgScrollbar;
 
-updateScrollbar(code: string) {
+updateScrollbar() {
   this.ngScrollbar.update();
 }
 ```
