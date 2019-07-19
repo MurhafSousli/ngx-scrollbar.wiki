@@ -1,5 +1,3 @@
-## Scroll Event
-
 To use `NgScrollbar` component functions, you will need to get the component reference from the template. this can be done using the `@ViewChild` decorator
 
 **Example:** Subscribe to the scroll event
