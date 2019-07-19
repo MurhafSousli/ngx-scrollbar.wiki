@@ -1,5 +1,3 @@
-## Scrolling functions
-
 All of the "scrollTo" functions return a promise that resolves when scrolling reaches the target.
 
 #### Scroll to position
@@ -16,27 +14,22 @@ scrollRef.scrollTo(options: SmoothScrollToOptions)
 #### Scroll to element
 
 ```ts
-scrollRef.scrollToElement(selector, offset?, duration?, easeFunc?)
+scrollRef.scrollToElement(element: HTMLElement, offset?: number, duration?: number, easeFunc?: Function)
 ```
 
-- **Selector:** target element selector.
+- **Element:** target element reference.
 - **Offset:** Set scroll offset, default 0.
 - **Duration:** time to reach the position in milliseconds, default null.
 - **EaseFunc:** the easing function for the smooth scroll.
 
-#### Scroll horizontally
+#### Scroll to selector
 
 ```ts
-scrollRef.scrollXTo(position, duration?, easeFunc?)
+scrollRef.scrollToSelector(selector: string, offset?: number, duration?: number, easeFunc?: Function)
 ```
 
-#### Scroll vertically
-
-```ts
-scrollRef.scrollYTo(position, duration?, easeFunc?)
-```
-
-- **Position:** scrolling position on the Y axis in pixels.
+- **Selector:** target element selector.
+- **Offset:** Set scroll offset, default 0.
 - **Duration:** time to reach the position in milliseconds, default null.
 - **EaseFunc:** the easing function for the smooth scroll.
 
@@ -100,7 +93,7 @@ scrollRef.scrollToRight(duration?, easeFunc?)
   <div #intro></div>
   <div #title></div>
   <div #body></div>
-  <div #comments"></div>
+  <div #comments></div>
   <div #author></div>
 </ng-scrollbar>
 
@@ -132,7 +125,7 @@ The following example scrolls to top whenever the user navigate to another page.
 ```ts
 export class AppComponent {
 
-  @ViewChild(NgScrollbar) scrollRef: NgScrollbar;
+  @ViewChild(NgScrollbar, { static: true }) scrollRef: NgScrollbar;
 
   constructor(router: Router) {
     router.events.pipe(
