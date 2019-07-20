@@ -1,6 +1,3 @@
-
-<a name="installation"/>
-
 ## Installation
 
 **NPM**
@@ -14,8 +11,6 @@ npm i -S ngx-scrollbar @angular/cdk
 ```bash
 yarn add ngx-scrollbar @angular/cdk
 ```
-
-<a name="usage"/>
 
 ## Usage
 
@@ -35,7 +30,7 @@ In your template
 
 ```html
 <ng-scrollbar>
-  <!-- Your Content -->
+  <!-- content -->
 </ng-scrollbar>
 ```
 
