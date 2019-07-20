@@ -12,3 +12,4 @@
 - [Smooth Scroll Module](smooth-scroll)
 - [Reached Module](reached-events)
 - [Development](development)
+- [Migration Guide (v4 to v5)](migration-guide)
