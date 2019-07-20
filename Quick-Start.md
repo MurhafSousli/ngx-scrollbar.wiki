@@ -51,5 +51,5 @@ Here is a [stackblitz](https://stackblitz.com/edit/ngx-scrollbar)
 | **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.               |
 | **[minThumbSize]**         | 20              | The minimum scrollbar thumb size in px.                               |
 | **[disableThumbDrag]**     | false           | A flag used to enable/disable the scrollbar thumb dragged event.      |
-| **[disableTrackClicks]**   | false           | A flag used to enable/disable the scrollbar track clicked event.      |
+| **[disableTrackClick]**    | false           | A flag used to enable/disable the scrollbar track clicked event.      |
 
