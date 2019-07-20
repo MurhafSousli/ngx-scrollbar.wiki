@@ -45,7 +45,7 @@ Here is a [stackblitz](https://stackblitz.com/edit/ngx-scrollbar)
 | **[visibility]**           | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always`        |
 | **[appearance]**           | `standard`      | Scrollbar appearance `standard`, `compact`.                           |
 | **[viewClass]**            | *null*          | Add custom class to the view.                                         |
-| **[barClass]**             | *null*          | Add custom class to scrollbars.                                       |
+| **[trackClass]**           | *null*          | Add custom class to scrollbars' tracks.                               |
 | **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                           |
 | **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead.        |
 | **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.               |
