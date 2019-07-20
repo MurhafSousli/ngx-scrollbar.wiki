@@ -49,4 +49,7 @@ Here is a [stackblitz](https://stackblitz.com/edit/ngx-scrollbar)
 | **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                           |
 | **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead.        |
 | **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.               |
+| **[minThumbSize]**         | 20              | The minimum scrollbar thumb size in px.                               |
+| **[disableThumbDrag]**     | false           | A flag used to enable/disable the scrollbar thumb dragged event.      |
+| **[disableTrackClicks]**   | false           | A flag used to enable/disable the scrollbar track clicked event.      |
 
