@@ -1,3 +1,9 @@
+Reached event is an addon feature to extend `NgScrollbar` component via `NgScrollbarReachedModule`.
+
+Once imported, reached outputs become available to use
+
+### Usage
+
 Import `NgScrollbarReachedModule` in your module
 
 ```ts
