@@ -1,0 +1,34 @@
+Import `NgScrollbarReachedModule` in your module
+
+```ts
+import { NgScrollbarModule, NgScrollbarReachedModule } from 'ngx-scrollbar';
+
+@NgModule({
+  imports: [
+    NgScrollbarModule,
+    NgScrollbarReachedModule
+  ]
+})
+```
+```html
+<ng-scrollbar (reachedBottom)="onBottomReached()" [reachedOffset]="200">
+  <div>{{scrollableContent}}</div>
+</ng-scrollbar>
+```
+```ts
+@Component({...})
+export class FooComponent {
+  onBottomReached() {
+    console.log('Reached!');
+  }
+}
+```
+
+`NgScrollbarReachedModule` provides 4 directives: 
+
+- `(reachedTop)`
+- `(reachedBottom)`
+- `(reachedStart)`
+- `(reachedEnd)`
+
+When using any of the above directives, `[reachedOffset]` is an input used to set the scroll offset.
