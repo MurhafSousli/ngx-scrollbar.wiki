@@ -1,61 +1,15 @@
 This guide highlights the changes happened in v5
 
-## 1. Options
+## 1. NgScrollbar inputs
 
-- Before
-  - `compact="true | false"`
-  - `trackX="true | false"`
-  - `trackY="true | false"`
-  - `invertX="true | false"`
-  - `invertY="true | false"`
-  - `shown="hover | always | native"`
-  - `disableOnBreakpoints="[Handset] | false"`
-
-- After
-  - `appearence="standard | compact"` in favor of `compact`.
-  - `track="vertical | horizontal | all"` in favor of `trackX` and `trackY`.
-  - `visibility="hover | always | native"` in favor of `shown`.
-  - `position="native | invertX | invertY | invertAll"` in favor of `invertX` and `invertY`.
-  - `disableOnBreakpoints` is deprecated.
-
-### Available Inputs / Outputs
-
-#### API v4
-
-| Name                       | Default value   | Description                                                    |
-| -------------------------- | --------------- | -------------------------------------------------------------- |
-| **[trackX]**               | `false`         | Horizontal scrollbar                                           |
-| **[trackY]**               | `true`          | Vertical scrollbar                                             |
-| **[invertX]**              | `false`         | Invert horizontal scrollbar position                           |
-| **[invertY]**              | `false`         | Invert vertical scrollbar position                             |
-| **[shown]**                | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always` |
-| **[viewClass]**            | *null*          | Add custom class to the view.                                  |
-| **[barClass]**             | *null*          | Add custom class to scrollbars.                                |
-| **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                    |
-| **[compact]**              | `false`         | Make scrollbars position appears over content.                 |
-| **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead. |
-| **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.        |
-| **[autoUpdate]**           | `true`          | Auto-update scrollbars on content changes.                     |
-| **[disableOnBreakpoints]** | `HandsetLandscape`, `HandsetPortrait` | Disable custom scrollbars on specific breakpoints. |
-
----
-
-#### API v5
-
-| Name                       | Default value   | Description                                                           |
-| -------------------------- | --------------- | --------------------------------------------------------------------- |
-| **[track]**                | `vertical`      | Directions to track `horizontal`, `vertical`, `all`                   |
-| **[position]**             | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`   |
-| **[visibility]**           | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always`        |
-| **[appearance]**           | `standard`      | Scrollbar appearance `standard`, `compact`.                           |
-| **[viewClass]**            | *null*          | Add custom class to the view.                                         |
-| **[trackClass]**           | *null*          | Add custom class to scrollbars' tracks.                               |
-| **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                           |
-| **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead.        |
-| **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.               |
-| **[minThumbSize]**         | 20              | The minimum scrollbar thumb size in px.                               |
-| **[disableThumbDrag]**     | false           | A flag used to enable/disable the scrollbar thumb dragged event.      |
-| **[disableTrackClick]**    | false           | A flag used to enable/disable the scrollbar track clicked event.      |
+| v4                             | v5                                                  |
+| ------------------------------ | --------------------------------------------------- |
+| ~[trackX], [trackY]~           | [track]="vertical, horizontal, all"                 |
+| ~[invertX], [invertY]~         | [position]="native, invertX, invertY, invertAll"    |
+| ~[compact]~                    | [appearence]="standard, compact"                    |
+| ~[barClass]~                   | [trackClass]                                        |
+| ~[shown]~                      | [visibility]                                        |
+| ~[disableOnBreakpoints]~       | *This option has been removed completely*           |
 
 
 ## 2. CSS variables
@@ -98,5 +52,46 @@ This guide highlights the changes happened in v5
 
 - After:
   - Smooth scroll functions became promises
+
+---
+
+### API of v4 and v5
+
+#### v4
+
+| Name                       | Default value   | Description                                                    |
+| -------------------------- | --------------- | -------------------------------------------------------------- |
+| **[trackX]**               | `false`         | Horizontal scrollbar                                           |
+| **[trackY]**               | `true`          | Vertical scrollbar                                             |
+| **[invertX]**              | `false`         | Invert horizontal scrollbar position                           |
+| **[invertY]**              | `false`         | Invert vertical scrollbar position                             |
+| **[shown]**                | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always` |
+| **[viewClass]**            | *null*          | Add custom class to the view.                                  |
+| **[barClass]**             | *null*          | Add custom class to scrollbars.                                |
+| **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                    |
+| **[compact]**              | `false`         | Make scrollbars position appears over content.                 |
+| **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead. |
+| **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.        |
+| **[autoUpdate]**           | `true`          | Auto-update scrollbars on content changes.                     |
+| **[disableOnBreakpoints]** | `HandsetLandscape`, `HandsetPortrait` | Disable custom scrollbars on specific breakpoints. |
+
+---
+
+#### v5
+
+| Name                       | Default value   | Description                                                           |
+| -------------------------- | --------------- | --------------------------------------------------------------------- |
+| **[track]**                | `vertical`      | Directions to track `horizontal`, `vertical`, `all`                   |
+| **[position]**             | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`   |
+| **[visibility]**           | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always`        |
+| **[appearance]**           | `standard`      | Scrollbar appearance `standard`, `compact`.                           |
+| **[viewClass]**            | *null*          | Add custom class to the view.                                         |
+| **[trackClass]**           | *null*          | Add custom class to scrollbars' tracks.                               |
+| **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                           |
+| **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead.        |
+| **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.               |
+| **[minThumbSize]**         | 20              | The minimum scrollbar thumb size in px.                               |
+| **[disableThumbDrag]**     | false           | A flag used to enable/disable the scrollbar thumb dragged event.      |
+| **[disableTrackClick]**    | false           | A flag used to enable/disable the scrollbar track clicked event.      |
 
 
