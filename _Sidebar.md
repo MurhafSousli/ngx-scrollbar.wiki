@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](https://github.com/MurhafSousli/ngx-scrollbar/wiki)
 - [Quick Start](quick-start)
 - [Options](options)
 - [Styling](styling)
