@@ -1,4 +1,4 @@
-- [Live Demo](https://MurhafSousli.github.io/ngx-scrollbar/)
+- [Home]()
 - [Quick Start](quick-start)
 - [Options](options)
 - [Styling](styling)
