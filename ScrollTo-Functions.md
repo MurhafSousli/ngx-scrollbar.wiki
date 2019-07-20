@@ -39,25 +39,25 @@ scrollRef.scrollToSelector(selector: string, offset?: number, duration?: number,
 #### Scroll to top
 
 ```ts
-scrollRef.scrollToTop(duration?, easeFunc?: Function)
+scrollRef.scrollToTop(duration?: number, easeFunc?: Function)
 ```
 
 #### Scroll to bottom
 
 ```ts
-scrollRef.scrollToBottom(duration?, easeFunc?: Function)
+scrollRef.scrollToBottom(duration?: number, easeFunc?: Function)
 ```
 
 #### Scroll to left
 
 ```ts
-scrollRef.scrollToLeft(duration?, easeFunc?: Function)
+scrollRef.scrollToLeft(duration?: number, easeFunc?: Function)
 ```
 
 #### Scroll to right
 
 ```ts
-scrollRef.scrollToRight(duration?, easeFunc?: Function)
+scrollRef.scrollToRight(duration?: number, easeFunc?: Function)
 ```
 
 - **Duration:** time to reach the position in milliseconds, default null.
