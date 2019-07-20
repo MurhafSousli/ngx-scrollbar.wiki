@@ -1,17 +1,18 @@
-All of the "scrollTo" functions return a promise that resolves when scrolling reaches the target.
+All of the "scrollTo" functions return a promise that resolves when scrolling reaches its target.
 
-#### Scroll to position
+## Scroll to position
 
 ```ts
 scrollRef.scrollTo(options: SmoothScrollToOptions)
 ```
 
-- **Left:** x position.
-- **Top:** y position.
-- **Duration:** time to reach the position in milliseconds, default null.
-- **EaseFunc:** the easing function for the smooth scroll.
+- Options:
+  - **Left:** x position.
+  - **Top:** y position.
+  - **Duration:** time to reach the position in milliseconds, default null.
+  - **EaseFunc:** the easing function for the smooth scroll.
 
-#### Scroll to element
+## Scroll to element
 
 ```ts
 scrollRef.scrollToElement(element: HTMLElement, offset?: number, duration?: number, easeFunc?: Function)
@@ -22,7 +23,7 @@ scrollRef.scrollToElement(element: HTMLElement, offset?: number, duration?: numb
 - **Duration:** time to reach the position in milliseconds, default null.
 - **EaseFunc:** the easing function for the smooth scroll.
 
-#### Scroll to selector
+## Scroll to selector
 
 ```ts
 scrollRef.scrollToSelector(selector: string, offset?: number, duration?: number, easeFunc?: Function)
@@ -33,28 +34,30 @@ scrollRef.scrollToSelector(selector: string, offset?: number, duration?: number,
 - **Duration:** time to reach the position in milliseconds, default null.
 - **EaseFunc:** the easing function for the smooth scroll.
 
+## Scroll to a direction
+
 #### Scroll to top
 
 ```ts
-scrollRef.scrollToTop(duration?, easeFunc?)
+scrollRef.scrollToTop(duration?, easeFunc?: Function)
 ```
 
 #### Scroll to bottom
 
 ```ts
-scrollRef.scrollToBottom(duration?, easeFunc?)
+scrollRef.scrollToBottom(duration?, easeFunc?: Function)
 ```
 
 #### Scroll to left
 
 ```ts
-scrollRef.scrollToLeft(duration?, easeFunc?)
+scrollRef.scrollToLeft(duration?, easeFunc?: Function)
 ```
 
 #### Scroll to right
 
 ```ts
-scrollRef.scrollToRight(duration?, easeFunc?)
+scrollRef.scrollToRight(duration?, easeFunc?: Function)
 ```
 
 - **Duration:** time to reach the position in milliseconds, default null.
@@ -103,11 +106,11 @@ scrollRef.scrollToRight(duration?, easeFunc?)
 The same can be done from component code using the `@ViewChild` decorator
 
 ```ts
-@ViewChild(NgScrollbar, { static: true }) scrollRef: NgScrollbar;
+@ViewChild(NgScrollbar, { static: true }) scrollbarRef: NgScrollbar;
 @ViewChild('comments', { static: true }) commentsSectionRef: ElementRef;
 
 scrollToUsageSection() {
-  this.scrollRef.scrollToElement(this.commentsSectionRef.nativeElement);
+  this.scrollbarRef.scrollToElement(this.commentsSectionRef.nativeElement);
 }
 ```
 
@@ -125,13 +128,13 @@ The following example scrolls to top whenever the user navigate to another page.
 ```ts
 export class AppComponent {
 
-  @ViewChild(NgScrollbar, { static: true }) scrollRef: NgScrollbar;
+  @ViewChild(NgScrollbar, { static: true }) scrollbarRef: NgScrollbar;
 
   constructor(router: Router) {
     router.events.pipe(
       filter(event => event instanceof NavigationEnd)),
       filter(() => !!this.scrollRef)),
-      tap((event: NavigationEnd) => this.scrollRef.scrollToTop())
+      tap((event: NavigationEnd) => this.scrollbarRef.scrollToTop())
     ).subscribe();
   }
 }
