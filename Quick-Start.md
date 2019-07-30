@@ -3,7 +3,7 @@
 **NPM**
 
 ```bash
-npm i ngx-scrollbar @angular/cdk
+npm i ngx-scrollbar@alpha @angular/cdk
 ```
 
 ## Usage
