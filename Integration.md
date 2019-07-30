@@ -5,7 +5,7 @@ The `scrollViewport` directive allows you to set use custom viewport element in 
 ```html
 <ng-scrollbar>
   <div scrollViewport class="custom-viewport">
-    <div class="content-wrapper">
+    <div class="any-class-name">
        <!-- content -->
     </div>
   </div>
