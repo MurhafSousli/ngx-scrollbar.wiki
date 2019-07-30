@@ -3,13 +3,7 @@
 **NPM**
 
 ```bash
-npm i -S ngx-scrollbar @angular/cdk
-```
-
-**YARN**
-
-```bash
-yarn add ngx-scrollbar @angular/cdk
+npm i ngx-scrollbar @angular/cdk
 ```
 
 ## Usage
@@ -43,7 +37,7 @@ Here is a [stackblitz](https://stackblitz.com/edit/ngx-scrollbar)
 | **[track]**                | `vertical`      | Directions to track `horizontal`, `vertical`, `all`                   |
 | **[position]**             | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`   |
 | **[visibility]**           | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always`        |
-| **[appearance]**           | `standard`      | Scrollbar appearance `standard`, `compact`.                           |
+| **[appearance]**           | `compact`       | Scrollbar appearance `standard`, `compact`.                           |
 | **[viewClass]**            | *null*          | Add custom class to the view.                                         |
 | **[trackClass]**           | *null*          | Add custom class to scrollbars' tracks.                               |
 | **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                           |
