@@ -1,4 +1,4 @@
-Smooth scroll feature is built-in `NgScrollbar` component, but if you like to use this feature outside the `NgScrollbar` component, then use this `SmoothScrollModule` which is available as an independent module `SmoothScrollModule` and it allows you to use smooth scroll functions on any scrollable element.
+Smooth scroll feature is built-in `NgScrollbar` component, but if you like to use this feature outside the `NgScrollbar` component, then use `SmoothScrollModule` which is available as an independent module. it allows you to use smooth scroll functions on any scrollable element.
 
 **SmoothScrollModule** provides: 
 
@@ -11,7 +11,7 @@ Smooth scroll feature is built-in `NgScrollbar` component, but if you like to us
 Import `SmoothScrollModule` in your module
 
 ```ts
-import { SmoothScrollModule } from 'ngx-scrollbar';
+import { SmoothScrollModule } from 'ngx-scrollbar/smooth-scroll';
 
 @NgModule({
   imports: [
