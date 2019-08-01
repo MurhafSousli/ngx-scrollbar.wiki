@@ -7,14 +7,17 @@ Once imported, reached outputs become available to use
 Import `NgScrollbarReachedModule` in your module
 
 ```ts
-import { NgScrollbarModule, NgScrollbarReachedModule } from 'ngx-scrollbar';
+import { NgScrollbarModule } from 'ngx-scrollbar';
+import { NgScrollbarReachedModule } from 'ngx-scrollbar/reached-event';
 
 @NgModule({
   imports: [
     NgScrollbarModule,
     NgScrollbarReachedModule
-  ]
+  ],
 })
+export class AppModule {
+}
 ```
 ```html
 <ng-scrollbar (reachedBottom)="onBottomReached()" [reachedOffset]="200">
