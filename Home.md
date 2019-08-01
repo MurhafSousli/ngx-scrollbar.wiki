@@ -12,3 +12,5 @@
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
 
 Custom overlay-scrollbars with native scrolling mechanism for Angular.
+
+### This documentation is WIP
