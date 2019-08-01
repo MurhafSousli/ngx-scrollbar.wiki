@@ -10,6 +10,20 @@ Good choice if your content does not change dynamically
 
 ## Content Sensor
 
+```ts
+import { NgScrollbarModule } from 'ngx-scrollbar';
+import { NgScrollbarContentSensorModule } from 'ngx-scrollbar/content-sensor';
+
+@NgModule({
+  imports: [
+    NgScrollbarModule,
+    NgScrollbarContentSensorModule
+  ],
+})
+export class AppModule {
+}
+```
+
 The `ContentSensor` directive observes content changes via the **MutationObserver API**
 
 ```html
@@ -22,6 +36,20 @@ The `ContentSensor` directive observes content changes via the **MutationObserve
 
 
 ## Resize Sensor
+
+```ts
+import { NgScrollbarModule } from 'ngx-scrollbar';
+import { NgScrollbarResizeSensorModule } from 'ngx-scrollbar/resize-sensor';
+
+@NgModule({
+  imports: [
+    NgScrollbarModule,
+    NgScrollbarResizeSensorModule
+  ],
+})
+export class AppModule {
+}
+```
 
 The `ResizeSensor` directive observes content dimensions changes caused by content changes and CSS.
 
