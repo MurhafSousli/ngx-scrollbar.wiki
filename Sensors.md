@@ -53,12 +53,12 @@ export class AppModule {
 
 The `ResizeSensor` directive observes content dimensions changes caused by content changes and CSS.
 
- > Since the **ResizeObserver API** is not fully supported in all browsers, we are using [this library](https://github.com/juggle/resize-observer) which polyfills the ResizeObserver API 
+ > Since the **ResizeObserver API** is not fully supported in all browsers, we are using [this library](https://github.com/que-etc/resize-observer-polyfill) which polyfills the ResizeObserver API 
 
 To use this directive, you will need to install the polyfill first.
 
 ```
-npm i @juggle/resize-observer
+npm i resize-observer-polyfill
 ```
 
 ```html
