@@ -9,7 +9,7 @@
 - [Integration](integration)
   - [CDK Virtual Scroll](Integration#integrate-with-cdk-virtualscroll)
   - [Infinite Scroll](Integration#integrate-with-ngx-infinite-scroll)
-- [Smooth Scroll Module](smooth-scroll)
 - [Reached Module](reached-events)
 - [Development](development)
 - [Migration Guide (v4 to v5)](migration-guide)
+- [Smooth Scroll Module (without NgScrollbar)](smooth-scroll)
