@@ -1,0 +1,1 @@
+Demo for version 5 is currently hosted here https://ngx-scrollbar.netlify.com/
