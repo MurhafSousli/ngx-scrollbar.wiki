@@ -1,5 +1,3 @@
-## Styling
-
 `NgScrollbar` makes it incredibly easy to customize your scrollbars styles 
 
 ```html
