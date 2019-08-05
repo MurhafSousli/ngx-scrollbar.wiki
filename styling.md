@@ -12,15 +12,15 @@ Use the following CSS variables:
 
 ```scss
 .my-scrollbar {
-  --scrollbar-color: transparent;
-  --scrollbar-container-color: transparent;
+  --scrollbar-border-radius: 7px;
+  --scrollbar-padding: 4px;
+  --scrollbar-viewport-margin: 0;
+  --scrollbar-track-color: transparent;
+  --scrollbar-wrapper-color: transparent;
   --scrollbar-thumb-color: rgba(0, 0, 0, 0.2);
-  --scrollbar-thumb-hover-color: rgba(0, 0, 0, 0.3);
-  --scrollbar-border-radius: 4px;
-  --scrollbar-size: 6px;
-  --scrollbar-padding: 8px;
-  --scroll-view-margin: 0;
-  --scroll-view-color: transparent;
+  --scrollbar-thumb-hover-color: var(--scrollbar-thumb-color);
+  --scrollbar-size: 5px;
+  --scrollbar-hover-size: var(--scrollbar-size);
 }
 ```
 
