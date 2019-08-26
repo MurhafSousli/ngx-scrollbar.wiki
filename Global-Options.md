@@ -15,5 +15,5 @@ Here is the API for setting the default options for scrollbar components across 
 | **[thumbDragDisabled]**       | false           | A flag used to enable/disable the scrollbar thumb dragged event.     |
 | **[trackClickDisabled]**      | false           | A flag used to enable/disable the scrollbar track clicked event.     |
 | **[windowResizeDebounce]**    | 0               | Debounce interval for detecting changes via window.resize event.     |
-| **[sensorDebounce]**          | 0               | The smooth scroll duration when a scrollbar is clicked.              |
-| **[sensorDisabled]**          | false           | Debounce interval for detecting changes via content observer.        |
+| **[sensorDebounce]**          | 0               | Debounce interval for detecting changes via `ResizeObserver`.        |
+| **[sensorDisabled]**          | false           | Whether `ResizeObserver` is disabled.                                |
