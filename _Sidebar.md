@@ -1,7 +1,6 @@
 - [Home](https://github.com/MurhafSousli/ngx-scrollbar/wiki)
 - [Quick Start](quick-start)
 - [Styling](styling)
-- [Sensors](sensors)
 - [Global Options](global-options)
 - [Scroll Event](scroll-event)
 - [ScrollTo Functions](scrollto-functions)
