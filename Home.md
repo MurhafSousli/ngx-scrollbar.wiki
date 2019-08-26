@@ -18,7 +18,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 **NPM**
 
 ```bash
-npm i ngx-scrollbar @angular/cdk
+npm i ngx-scrollbar @angular/cdk @juggle/resize-observer
 ```
 
 ## Usage
