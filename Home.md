@@ -63,4 +63,5 @@ Here is a [stackblitz](https://stackblitz.com/edit/ngx-scrollbar)
 | **[trackClickDisabled]**       | false           | A flag used to enable/disable the scrollbar track clicked event.    |
 | **[sensorDebounce]**           | 0               | Debounce interval for detecting changes via `ResizeObserver`.       |
 | **[sensorDisabled]**           | false           | Whether `ResizeObserver` is disabled.                               |
+| **(updated)**                  | -               | Output that emits when the scrollbar component is updated.          |
 
