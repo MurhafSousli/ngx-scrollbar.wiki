@@ -12,8 +12,8 @@ Here is the API for setting the default options for scrollbar components across 
 | **[disabled]**                | false           | Disable the custom scrollbars and use the native ones instead.       |
 | **[scrollToDuration]**        | 400             | The smooth scroll duration when a scrollbar is clicked.              |
 | **[minThumbSize]**            | 20              | The minimum scrollbar thumb size in px.                              |
-| **[disableThumbDrag]**        | false           | A flag used to enable/disable the scrollbar thumb dragged event.     |
-| **[disableTrackClicks]**      | false           | A flag used to enable/disable the scrollbar track clicked event.     |
+| **[thumbDragDisabled]**       | false           | A flag used to enable/disable the scrollbar thumb dragged event.     |
+| **[trackClickDisabled]**      | false           | A flag used to enable/disable the scrollbar track clicked event.     |
 | **[windowResizeDebounce]**    | 200             | Debounce interval for detecting changes via window.resize event.     |
 | **[contentObserverDebounce]** | 0               | Debounce interval for detecting changes via content observer.        |
 | **[resizeObserverDebounce]**  | 0               | The smooth scroll duration when a scrollbar is clicked.              |
