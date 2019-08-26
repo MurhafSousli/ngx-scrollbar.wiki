@@ -1,3 +1,23 @@
+To set global options for all scrollbar components, provide the token `NG_SCROLLBAR_OPTIONS` with a value
+
+```ts
+import { NgScrollbarModule, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
+
+@NgModule({
+  imports: [
+    NgScrollbarModule
+  ],
+  providers: [
+    { 
+       provide: NG_SCROLLBAR_OPTIONS,
+       useValue: {
+          // ... options
+       }
+    }
+  ]
+})
+```
+
 Here is the API for setting the default options for scrollbar components across the app
 
 | Name                          | Default value   | Description                                                          |
