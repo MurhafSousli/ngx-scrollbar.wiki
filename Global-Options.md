@@ -10,10 +10,10 @@ Here is the API for setting the default options for scrollbar components across 
 | **[trackClass]**              | *null*          | Add custom class to scrollbars' tracks.                              |
 | **[thumbClass]**              | *null*          | Add custom class to scrollbars' thumbnails.                          |
 | **[disabled]**                | false           | Disable the custom scrollbars and use the native ones instead.       |
-| **[scrollToDuration]**        | 400             | The smooth scroll duration when a scrollbar is clicked.              |
+| **[trackClickScrollDuration]**| 300             | The smooth scroll duration when a scrollbar is clicked.              |
 | **[minThumbSize]**            | 20              | The minimum scrollbar thumb size in px.                              |
 | **[thumbDragDisabled]**       | false           | A flag used to enable/disable the scrollbar thumb dragged event.     |
 | **[trackClickDisabled]**      | false           | A flag used to enable/disable the scrollbar track clicked event.     |
-| **[windowResizeDebounce]**    | 200             | Debounce interval for detecting changes via window.resize event.     |
-| **[contentObserverDebounce]** | 0               | Debounce interval for detecting changes via content observer.        |
-| **[resizeObserverDebounce]**  | 0               | The smooth scroll duration when a scrollbar is clicked.              |
+| **[windowResizeDebounce]**    | 0               | Debounce interval for detecting changes via window.resize event.     |
+| **[sensorDebounce]**          | 0               | The smooth scroll duration when a scrollbar is clicked.              |
+| **[sensorDisabled]**          | false           | Debounce interval for detecting changes via content observer.        |
