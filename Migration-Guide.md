@@ -59,6 +59,8 @@ This guide highlights the changes happened in v5
 - After:
   - Smooth scroll functions became promises
 
+- The functions `ScrollXTo()` and `ScrollYTo()` are deprecated, now use only `scrollTo()`
+
 ---
 
 ### API of v4 and v5
