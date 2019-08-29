@@ -1,4 +1,4 @@
-The `scrollViewport` directive allows you to use a custom viewport element in your template. It is used to integration with other libraries where the viewport can be another component or directive
+The `scrollViewport` directive allows you to use a custom viewport element in your template. It is used for integration with other libraries where the viewport can be another component or directive
  
 ### Basic usage
 
