@@ -16,16 +16,6 @@ The `scrollViewport` directive allows you to set use custom viewport element in 
 
 > **NOTE**: When using `scrollViewport` directive on an element, It is recommended that the viewport element has one and only once child element that acts as a content wrapper _(like `.content-wrapper` in the above example)_, this content wrapper is needed if you are using the `ResizeSensor` which observes content changes and updates the UI accordingly.
 
-### Integrate with [CDK VirtualScroll](https://material.angular.io/cdk/scrolling/overview#virtual-scrolling).
-
-```html
-<ng-scrollbar>
-  <cdk-virtual-scroll-viewport itemSize="50" scrollViewPort>
-    <div *cdkVirtualFor="let item of items">{{item}}</div>
-  </cdk-virtual-scroll-viewport>
-</ng-scrollbar>
-```
-
 ### Integrate with [ngx-infinite-scroll](https://github.com/orizens/ngx-infinite-scroll).
 
 ```html
@@ -39,3 +29,51 @@ The `scrollViewport` directive allows you to set use custom viewport element in 
   </div>
 </ng-scrollbar>
 ```
+
+### Integrate with [CDK VirtualScroll](https://material.angular.io/cdk/scrolling/overview#virtual-scrolling).
+
+```html
+<ng-scrollbar>
+  <cdk-virtual-scroll-viewport itemSize="50" scrollViewPort>
+    <div *cdkVirtualFor="let item of items">{{item}}</div>
+  </cdk-virtual-scroll-viewport>
+</ng-scrollbar>
+```
+
+### Integrate with [CDK Drag and Drop](https://material.angular.io/cdk/drag-drop/overview)
+
+```html
+<ng-scrollbar track="horizontal" appearance="standard">
+
+  <div class="tabs"
+       scrollViewport
+       #tabDropList="cdkDropList" 
+       dropListScroller 
+       cdkDropList 
+       cdkDropListLockAxis="x" 
+       cdkDropListOrientation="horizontal"
+       [cdkDropListAutoScrollDisabled]="true"
+       (cdkDropListDropped)="drop($event)">
+
+    <div class="tab" *ngFor="let tab of tabs" 
+                     [ngClass]="{ selected: selectedTab === tab.id }" 
+                     cdkDrag 
+                     [cdkDragData]="tab"
+                     (cdkDragStarted)="onDragStarted($event)"
+		     (mousedown)="selectedTab = tab.id"
+                     (click)="onSelectTab(tab)">
+      <span class="tab-label">{{ tab.label }}</span>
+      <span class="tab-close pi pi-times"></span>
+    </div>
+
+  </div>
+</ng-scrollbar>
+```
+```scss
+ng-scrollbar {
+  height: 70px;
+  width: 100%;
+}
+```
+
+Demo: https://stackblitz.com/edit/angular-xozc2r
