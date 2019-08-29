@@ -41,14 +41,13 @@ This guide highlights the changes happened in v5
 
 ```scss
 .my-scrollbar {
-  --scrollbar-color: transparent;
-  --scrollbar-container-color: transparent;
-  --scrollbar-thumb-color: rgba(0, 0, 0, 0.2);
-  --scrollbar-thumb-hover-color: var(--scrollbar-thumb-color); // no hover effect value by default
   --scrollbar-border-radius: 7px;
+  --scrollbar-padding: 4px;
+  --scrollbar-track-color: transparent;
+  --scrollbar-thumb-color: rgba(0, 0, 0, 0.2);
+  --scrollbar-thumb-hover-color: var(--scrollbar-thumb-color);
   --scrollbar-size: 5px;
-  --scrollbar-padding: 8px;
-  --scroll-view-margin: 0;
+  --scrollbar-hover-size: var(--scrollbar-size);
 }
 ```
 
