@@ -96,7 +96,7 @@ This guide highlights the changes happened in v5
 | **[trackClass]**           | *null*          | Add custom class to scrollbars' tracks.                               |
 | **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                           |
 | **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead.        |
-| **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.               |
+| **[trackClickScrollDuration]** | `400`           | The smooth scroll duration when a scrollbar is clicked.           |
 | **[minThumbSize]**         | 20              | The minimum scrollbar thumb size in px.                               |
 | **[thumbDragDisabled]**    | false           | A flag used to enable/disable the scrollbar thumb dragged event.      |
 | **[trackClickDisabled]**   | false           | A flag used to enable/disable the scrollbar track clicked event.      |
