@@ -1,5 +1,12 @@
 This guide highlights the changes happened in v5
 
+## 0. New peer dependency package
+
+| v4                                 | v5                                                         |
+| ---------------------------------- | ---------------------------------------------------------- |
+| `npm i ngx-scrollbar @angular/cdk` | `npm i ngx-scrollbar @angular/cdk @juggle/resize-observer` |
+
+
 ## 1. NgScrollbar inputs
 
 | v4                             | v5                                                  |
@@ -84,14 +91,14 @@ This guide highlights the changes happened in v5
 | **[track]**                | `vertical`      | Directions to track `horizontal`, `vertical`, `all`                   |
 | **[position]**             | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`   |
 | **[visibility]**           | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always`        |
-| **[appearance]**           | `standard`      | Scrollbar appearance `standard`, `compact`.                           |
+| **[appearance]**           | `compact`       | Scrollbar appearance `standard`, `compact`.                           |
 | **[viewClass]**            | *null*          | Add custom class to the view.                                         |
 | **[trackClass]**           | *null*          | Add custom class to scrollbars' tracks.                               |
 | **[thumbClass]**           | *null*          | Add custom class to scrollbars' thumbnails.                           |
 | **[disabled]**             | `false`         | Disable the custom scrollbars and use the native ones instead.        |
 | **[scrollToDuration]**     | `400`           | The smooth scroll duration when a scrollbar is clicked.               |
 | **[minThumbSize]**         | 20              | The minimum scrollbar thumb size in px.                               |
-| **[disableThumbDrag]**     | false           | A flag used to enable/disable the scrollbar thumb dragged event.      |
-| **[disableTrackClick]**    | false           | A flag used to enable/disable the scrollbar track clicked event.      |
+| **[thumbDragDisabled]**    | false           | A flag used to enable/disable the scrollbar thumb dragged event.      |
+| **[trackClickDisabled]**   | false           | A flag used to enable/disable the scrollbar track clicked event.      |
 
 
