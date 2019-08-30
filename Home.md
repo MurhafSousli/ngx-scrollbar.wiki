@@ -13,6 +13,8 @@
 
 Custom overlay-scrollbars with native scrolling mechanism for Angular.
 
+ > **NOTE:** This package doesn't support IE11
+
 ## Installation
 
 **NPM**
