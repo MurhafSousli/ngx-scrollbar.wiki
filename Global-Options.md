@@ -24,7 +24,7 @@ Here is the API for setting the default options for scrollbar components across 
 | ----------------------------- | --------------- | -------------------------------------------------------------------- |
 | **[track]**                   | `vertical`      | Directions to track `horizontal`, `vertical`, `all`                  |
 | **[position]**                | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`  |
-| **[visibility]**              | `native`        | Invert Vertical scrollbar position `native`, `hover`, `always`       |
+| **[visibility]**              | `native`        | Scrollbar visibility `native`, `hover`, `always`                     |
 | **[appearance]**              | `compact`       | Scrollbar appearance `standard`, `compact`.                          |
 | **[viewClass]**               | *null*          | Add custom class to the view.                                        |
 | **[trackClass]**              | *null*          | Add custom class to scrollbars' tracks.                              |
