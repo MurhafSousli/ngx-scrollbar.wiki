@@ -13,7 +13,7 @@ This guide highlights the changes happened in v5
 | ------------------------------ | --------------------------------------------------- |
 | ~[trackX], [trackY]~           | [track]="vertical, horizontal, all"                 |
 | ~[invertX], [invertY]~         | [position]="native, invertX, invertY, invertAll"    |
-| ~[compact]~                    | [appearence]="standard, compact"                    |
+| ~[compact]~                    | [appearance]="standard, compact"                    |
 | ~[barClass]~                   | [trackClass]                                        |
 | ~[shown]~                      | [visibility]                                        |
 | ~[disableOnBreakpoints]~       | *This option has been removed completely*           |
