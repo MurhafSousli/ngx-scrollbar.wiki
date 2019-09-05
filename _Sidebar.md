@@ -8,7 +8,7 @@
   - [Infinite Scroll](Integration#integrate-with-ngx-infinite-scroll)
   - [CDK Virtual Scroll](Integration#integrate-with-cdk-virtualscroll)
   - [CDK Drag and Drop](Integration#integrate-with-cdk-drag-and-drop)
-- [Reached Module](reached-events)
+- [Reached events](reached-events)
 - [Development](development)
 - [Migration Guide (v4 to v5)](migration-guide)
 
