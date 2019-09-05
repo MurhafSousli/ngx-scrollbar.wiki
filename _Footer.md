@@ -2,7 +2,7 @@
 
 ## Sponsoring ngx-scrollbar
 
-[![Backers on Open Collective](https://opencollective.com/ngx-scrollbar/tiers/backer/badge.svg?label=backer&color=brightgreen)](#sponsoring-ngx-scrollbar)
+[![Backers on Open Collective](https://opencollective.com/ngx-scrollbar/tiers/backers/badge.svg?label=Backers&color=brightgreen)](#sponsoring-ngx-scrollbar)
 
 Become a gold sponsor and get your logo on our README on GitHub and the front page of [https://ngx-scrollbar.netlify.com/](https://ngx-scrollbar.netlify.com/).
 
