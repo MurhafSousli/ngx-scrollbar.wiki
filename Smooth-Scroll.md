@@ -27,7 +27,7 @@ import { SmoothScrollModule } from 'ngx-scrollbar/smooth-scroll';
   <div>{{scrollableContent}}</div>
 </div>
 
-<button (click)="scrollable.scrollToBottom(500)">Scroll to bottom</button>
+<button (click)="scrollable.scrollTo({ bottom: 0, duration: 500 })">Scroll to bottom</button>
 ```
 
 ### `SmoothScrollManager` service example
@@ -38,7 +38,7 @@ export class FooComponent {
   constructor(private el: ElementRef, private smoothScroll: SmoothScrollManager) {
   }
   scrollTop() {
-    this.smoothScroll.scrollToTop(this.el.nativeElement, 800);
+    this.smoothScroll.scrollTo(this.el.nativeElement, { top: 0, duration: 800 });
   }
 }
 ```
