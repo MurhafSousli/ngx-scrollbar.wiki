@@ -14,7 +14,7 @@ The `scrollViewport` directive allows you to use a custom viewport element in yo
 
 > **NOTE**: `scrollViewport` directive must be used on the direct child of `<ng-scrollbar>`
 
-> **NOTE**: When using `scrollViewport` directive on an element, It is recommended for the custom viewport to have one and only once child element that acts as a content wrapper _(like `.scroll-content-wrapper` in the above example)_, this content wrapper will be used by the ResizeObserver API to observes content changes and updates the UI accordingly.
+> **NOTE**: When `scrollViewport` directive is used on an element, It is recommended that its host element to have one and only one child element that acts as a content wrapper _(like `.scroll-content-wrapper` in the above example)_, this content wrapper will be used by the ResizeObserver API to observes content changes and updates the UI accordingly.
 
 ### Integrate with [ngx-infinite-scroll](https://github.com/orizens/ngx-infinite-scroll).
 
