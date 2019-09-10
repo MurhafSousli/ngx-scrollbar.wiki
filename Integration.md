@@ -76,4 +76,4 @@ ng-scrollbar {
 }
 ```
 
-Demo: https://stackblitz.com/edit/angular-xozc2r
+Demo: https://stackblitz.com/edit/ngx-scrollbar-cdk-drag-drop
