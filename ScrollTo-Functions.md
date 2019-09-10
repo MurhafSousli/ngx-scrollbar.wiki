@@ -1,67 +1,36 @@
-All of the "scrollTo" functions return a promise that resolves when scrolling reaches its target.
+The smooth scroll function returns a promise that resolves when scrolling reaches the point or target.
 
 ## Scroll to position
 
 ```ts
-scrollRef.scrollTo(options: SmoothScrollToOptions)
+scrollable.scrollTo(options: SmoothScrollToOptions)
 ```
 
-- Options:
-  - **Left:** x position.
-  - **Top:** y position.
-  - **Duration:** time to reach the position in milliseconds, default null.
-  - **EaseFunc:** the easing function for the smooth scroll.
+- **Element:** target HTMLElement, or ElementRef or the selector string.
+- **Options:**
+  - **Top:** Set top offset, default `null`.
+  - **Bottom:** Set bottom offset, default `null`.
+  - **Start:** Set start offset (evaluates left in ltr, in right rtl), default `null`.
+  - **End:** Set end offset (evaluates right in ltr, in left rtl), default `null`.
+  - **Left:** Set left offset, default `null`.
+  - **Right:** Set right offset, default `null`.
+  - **Duration:** Time to reach the target in ms, default `null`.
+  - **Easing:** Smooth scroll animation can be customized using the bezier-easing properties `{ x1, y1, x2, y2 }`.
+
+Avoid setting `top` and `bottom`, or `start` and `end`, or `left` and `right` at the same time because that would obviously not work.
 
 ## Scroll to element
 
 ```ts
-scrollRef.scrollToElement(element: HTMLElement, offset?: number, duration?: number, easeFunc?: Function)
+scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 ```
 
-- **Element:** target element reference.
-- **Offset:** Set scroll offset, default 0.
-- **Duration:** time to reach the position in milliseconds, default null.
-- **EaseFunc:** the easing function for the smooth scroll.
-
-## Scroll to selector
-
-```ts
-scrollRef.scrollToSelector(selector: string, offset?: number, duration?: number, easeFunc?: Function)
-```
-
-- **Selector:** target element selector.
-- **Offset:** Set scroll offset, default 0.
-- **Duration:** time to reach the position in milliseconds, default null.
-- **EaseFunc:** the easing function for the smooth scroll.
-
-## Scroll to a direction
-
-#### Scroll to top
-
-```ts
-scrollRef.scrollToTop(duration?: number, easeFunc?: Function)
-```
-
-#### Scroll to bottom
-
-```ts
-scrollRef.scrollToBottom(duration?: number, easeFunc?: Function)
-```
-
-#### Scroll to left
-
-```ts
-scrollRef.scrollToLeft(duration?: number, easeFunc?: Function)
-```
-
-#### Scroll to right
-
-```ts
-scrollRef.scrollToRight(duration?: number, easeFunc?: Function)
-```
-
-- **Duration:** time to reach the position in milliseconds, default null.
-- **EaseFunc:** the easing function for the smooth scroll.
+- **Element:** target HTMLElement, or ElementRef or the selector string.
+- **Options:**
+  - **Left:** Set left offset, default `null`.
+  - **Right:** Set right offset, default `null`.
+  - **Duration:** time to reach the position in milliseconds, default `null`.
+  - **Easing:** Smooth scroll animation can be customized using the bezier-easing properties `{ x1, y1, x2, y2 }`.
 
 ## Scrolling examples
 
@@ -72,27 +41,29 @@ scrollRef.scrollToRight(duration?: number, easeFunc?: Function)
   <!-- Content -->
 </ng-scrollbar>
 
-<button (click)="scrollbarRef.scrollToTop()">Go to top</button>
+<button (click)="scrollbarRef.scrollTo({ top: 0 })">Go to top</button>
 ```
 
 ### Scroll to a specific element by a selector
 
 ```html
-<ng-scrollbar #scrollbarRef>
+<ng-scrollbar #scrollbale>
   <div id="..."></div>
   <div id="..."></div>
   <div id="..."></div>
-  <div id="usage"></div>
-  <div id="..."></div>
+  <div id="comments"></div>
+  <div #footer></div>
 </ng-scrollbar>
 
-<button (click)="scrollbarRef.scrollToSelector('#usage')">Usage Section</button>
+<button (click)="scrollbale.scrollToElement('#comments')">Comments Section</button>
+
+<button (click)="scrollable.scrollToElement(footer)">Scroll to footer</button>
 ```
 
 ### Scroll to a specific element by element reference
 
 ```html
-<ng-scrollbar #scrollbarRef>
+<ng-scrollbar #scrollbale>
   <div #intro></div>
   <div #title></div>
   <div #body></div>
@@ -100,17 +71,17 @@ scrollRef.scrollToRight(duration?: number, easeFunc?: Function)
   <div #author></div>
 </ng-scrollbar>
 
-<button (click)="scrollbarRef.scrollToElement(comments)">Usage Section</button>
+<button (click)="scrollbale.scrollToElement(comments)">Usage Section</button>
 ```
 
 The same can be done from component code using the `@ViewChild` decorator
 
 ```ts
-@ViewChild(NgScrollbar, { static: true }) scrollbarRef: NgScrollbar;
-@ViewChild('comments', { static: true }) commentsSectionRef: ElementRef;
+@ViewChild(NgScrollbar, { static: true }) scrollable: NgScrollbar;
+@ViewChild('comments', { static: true }) commentsSection: ElementRef;
 
-scrollToUsageSection() {
-  this.scrollbarRef.scrollToElement(this.commentsSectionRef.nativeElement);
+scrollToCommentsSection() {
+  this.scrollable.scrollToElement(this.commentsSection);
 }
 ```
 
@@ -118,7 +89,7 @@ scrollToUsageSection() {
 ### Scroll to top on route change
 
 If you wrap the `<router-outlet>` inside `<ng-scrollbar>`, you can scroll to top on route changes, like the following example:
-The following example scrolls to top whenever the user navigate to another page.
+The following example scrolls to top whenever the user navigates to another page.
 
 ```html
 <ng-scrollbar>
@@ -128,13 +99,13 @@ The following example scrolls to top whenever the user navigate to another page.
 ```ts
 export class AppComponent {
 
-  @ViewChild(NgScrollbar, { static: true }) scrollbarRef: NgScrollbar;
+  @ViewChild(NgScrollbar, { static: true }) scrollable: NgScrollbar;
 
   constructor(router: Router) {
     router.events.pipe(
       filter(event => event instanceof NavigationEnd)),
-      filter(() => !!this.scrollRef)),
-      tap((event: NavigationEnd) => this.scrollbarRef.scrollToTop())
+      filter(() => !!this.scrollable)),
+      tap((event: NavigationEnd) => this.scrollable.scrollTo({ top: 0, duration: 500 }))
     ).subscribe();
   }
 }
