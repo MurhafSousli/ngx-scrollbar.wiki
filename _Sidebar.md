@@ -2,7 +2,7 @@
 - [Styling](styling)
 - [Global Options](global-options)
 - [Scroll Event](scroll-event)
-- [ScrollTo Functions](scrollto-functions)
+- [Smooth Scroll Functions](smooth-scroll-functions)
 - [Update Scrollbars Manually](manual-update)
 - [Integration](integration)
   - [Infinite Scroll](Integration#integrate-with-ngx-infinite-scroll)
