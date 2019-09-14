@@ -88,7 +88,8 @@ scrollToCommentsSection() {
 
 ### Scroll to top on route change
 
-If you wrap the `<router-outlet>` inside `<ng-scrollbar>`, you can scroll to top on route changes, like the following example:
+If you wrap the `<router-outlet>` inside `<ng-scrollbar>`, you can scroll to the top on route changes.
+
 The following example scrolls to top whenever the user navigates to another page.
 
 ```html
