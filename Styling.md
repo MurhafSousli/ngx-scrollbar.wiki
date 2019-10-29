@@ -19,6 +19,8 @@ Use the following CSS variables:
   --scrollbar-thumb-hover-color: var(--scrollbar-thumb-color);
   --scrollbar-size: 5px;
   --scrollbar-hover-size: var(--scrollbar-size);
+  --scrollbar-thumb-transition: height ease-out 150ms, width ease-out 150ms;
+  --scrollbar-track-transition: height ease-out 150ms, width ease-out 150ms;
 }
 ```
 
