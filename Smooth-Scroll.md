@@ -43,4 +43,4 @@ export class FooComponent {
 }
 ```
 
-See all [ScrollTo Functions](scrollto-functions).
+See all [ScrollTo Functions](smooth-scroll-functions).
