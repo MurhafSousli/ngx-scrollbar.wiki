@@ -35,5 +35,5 @@ Here is the API for setting the default options for scrollbar components across 
 | **[windowResizeDebounce]**    | 0               | Debounce interval for detecting changes via window.resize event.     |
 | **[sensorDebounce]**          | 0               | Debounce interval for detecting changes via `ResizeObserver`.        |
 | **[sensorDisabled]**          | false           | Whether `ResizeObserver` is disabled.                                |
-| **[pointerEventsMethod]**     | `viewport`      | The method used to detect the scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
+| **[pointerEventsMethod]**     | `viewport`      | The method used to detect scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
 | **[pointerEventsDisabled]**   | false           | Enable/disable the scrollbar track clicked and thumb dragged events. |
