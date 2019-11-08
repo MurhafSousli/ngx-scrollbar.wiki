@@ -63,9 +63,8 @@ Here is a [stackblitz](https://stackblitz.com/edit/ngx-scrollbar)
 | **[disabled]**                 | `false`         | Disable the custom scrollbars and use the native ones instead.      |
 | **[trackClickScrollDuration]** | 300             | The smooth scroll duration when a scrollbar is clicked.             |
 | **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
-| **[thumbDragDisabled]**        | false           | A flag used to enable/disable the scrollbar thumb dragged event.    |
-| **[trackClickDisabled]**       | false           | A flag used to enable/disable the scrollbar track clicked event.    |
 | **[sensorDebounce]**           | 0               | Debounce interval for detecting changes via `ResizeObserver`.       |
 | **[sensorDisabled]**           | false           | Whether `ResizeObserver` is disabled.                               |
+| **[pointerEventsMethod]**     | `viewport`      | The method used to detect scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
+| **[pointerEventsDisabled]**   | false           | Enable/disable the scrollbar track clicked and thumb dragged events. |
 | **(updated)**                  | -               | Output that emits when the scrollbar component is updated.          |
-
