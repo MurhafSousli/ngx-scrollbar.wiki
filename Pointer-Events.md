@@ -14,7 +14,7 @@ In version 7, we introduced 2 ways of detecting pointer-events such as track cli
 <table>
   <thead>
     <tr>
-      <th><br></th>
+      <th>Appearance ↓</th>
       <th>viewport</th>
       <th>scrollbar</th>
     </tr>
@@ -36,7 +36,7 @@ In version 7, we introduced 2 ways of detecting pointer-events such as track cli
       </td>
     </tr>
     <tr>
-      <td><b>compact</b></td>
+      <td><b>Compact</b></td>
       <td>
         <ul>
           <li>Content overlaps under the scrollbar as intended</li>
