@@ -16,7 +16,7 @@
 
 ---
 
-- For angular v6, use the legacy version (unsupported) **v4.2.0** [Read the docs](https://github.com/MurhafSousli/ngx-scrollbar/blob/master/README_V4.md)
+- For **Angular < 8**, use the legacy version `ngx-scrollbar@4.2.0` (unsupported). [Docs for v4](https://github.com/MurhafSousli/ngx-scrollbar/blob/master/README_V4.md)
 
 ---
 
