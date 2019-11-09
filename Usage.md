@@ -29,7 +29,7 @@ In your template
 </ng-scrollbar>
 ```
 
-Here is a [stackblitz](https://stackblitz.com/edit/ngx-scrollbar)
+- Try it online using this [stackblitz example](https://stackblitz.com/edit/ngx-scrollbar)
 
 ## Options
 
