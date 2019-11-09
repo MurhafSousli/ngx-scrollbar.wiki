@@ -5,7 +5,6 @@
 - [Pointer Events](pointer-events)
 - [Scroll Event](scroll-event)
 - [Smooth Scroll Functions](smooth-scroll-functions)
-- [Update Scrollbars Manually](manual-update)
 - [Integration](integration)
   - [Infinite Scroll](Integration#integrate-with-ngx-infinite-scroll)
   - [CDK Virtual Scroll](Integration#integrate-with-cdk-virtualscroll)
