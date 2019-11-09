@@ -1,4 +1,5 @@
 - [Home](https://github.com/MurhafSousli/ngx-scrollbar/wiki)
+- [Usage](usage)
 - [Styling](styling)
 - [Global Options](global-options)
 - [Pointer Events](pointer-events)
