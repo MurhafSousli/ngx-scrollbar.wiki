@@ -1,7 +1,7 @@
 
 ## Installation
 
-**NPM**
+Install with **npm**
 
 ```bash
 npm i ngx-scrollbar @angular/cdk
@@ -33,6 +33,10 @@ In your template
 
 ## Options
 
+> You can set global options for all scrollbars across your app, see the [global options](global-options) chapter.
+
+Here is a list of inputs and outputs of `ng-scrollbar` component:
+
 | Name                           | Default value   | Description                                                         |
 | ------------------------------ | --------------- | ------------------------------------------------------------------- |
 | **[track]**                    | `vertical`      | Directions to track `horizontal`, `vertical`, `all`                 |
@@ -50,3 +54,4 @@ In your template
 | **[pointerEventsMethod]**     | `viewport`      | The method used to detect scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
 | **[pointerEventsDisabled]**   | false           | Enable/disable the scrollbar track clicked and thumb dragged events. |
 | **(updated)**                  | -               | Output that emits when the scrollbar component is updated.          |
+
