@@ -16,8 +16,9 @@
 
 ---
 
-- For **Angular < 8**, use the legacy version `ngx-scrollbar@4.2.0` (unsupported). [Docs for v4](https://github.com/MurhafSousli/ngx-scrollbar/blob/master/README_V4.md)
+- [Smooth Scroll Module (without NgScrollbar)](smooth-scroll)
 
 ---
 
-- [Smooth Scroll Module (without NgScrollbar)](smooth-scroll)
+- For **Angular < 8**
+use the legacy version `ngx-scrollbar@4.2.0` (unsupported). [Docs for v4](https://github.com/MurhafSousli/ngx-scrollbar/blob/master/README_V4.md)
