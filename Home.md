@@ -31,7 +31,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 ## Compatiblity
 
 - This package doesn't support IE11
-- For **Angular < 8**, use the legacy version `ngx-scrollbar@4.2.0` however it is not supported anymore.
+- For **Angular < 8**, use the legacy version `ngx-scrollbar@4.2.0` (unsupported).
   - [Docs v4](https://github.com/MurhafSousli/ngx-scrollbar/blob/master/README_V4.md)
   - [Demo v4](https://ngx-scrollbar-v4.netlify.com/)
   - [Stackblitz v4](https://stackblitz.com/edit/ngx-scrollbar-v4)
