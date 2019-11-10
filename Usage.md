@@ -35,7 +35,7 @@ In your template
 
 > You can set global options for all scrollbars across your app, see the [global options](global-options) chapter.
 
-Here is a list of inputs and outputs of `ng-scrollbar` component:
+Here is `ng-scrollbar` component inputs and outputs table:
 
 | Name                           | Default value   | Description                                                         |
 | ------------------------------ | --------------- | ------------------------------------------------------------------- |
