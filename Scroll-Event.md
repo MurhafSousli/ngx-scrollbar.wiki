@@ -10,12 +10,11 @@ ngAfterViewInit() {
 }
 ```
 
- > Note: in order to avoid hitting change detection for every scroll event, all of the events emitted from this stream will be run outside the Angular zone. If you need to update any data bindings as a result of a scroll event, you have to run the callback using `NgZone.run`.
+ > Note: in order to avoid hitting change detection for every scroll event, all of the events emitted from this stream will be run outside the Angular zone. If you need to update the UI using the scroll event, you should to run your code inside the Angular zone, `NgZone.run(() => )`.
 
 
-## Example:
+### Example: Change the header font size on scroll event
 
-Change the header font size on scroll event
 
 ```ts
 @Component({
@@ -57,4 +56,4 @@ export class PageTitleComponent {
 }
 ```
 
-Check out the example in this [stackblitz](https://stackblitz.com/edit/ngx-scrollbar?file=src%2Fapp%2Fscroll-event%2Fscroll-event%2Fscroll-event.component.ts)
+Here is the [example demo stackblitz](https://stackblitz.com/edit/ngx-scrollbar?file=src%2Fapp%2Fscroll-event%2Fscroll-event%2Fscroll-event.component.ts)
