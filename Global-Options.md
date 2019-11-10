@@ -1,4 +1,4 @@
-To set global options for all scrollbar components, provide the token `NG_SCROLLBAR_OPTIONS` with a value
+To set global options for all scrollbar components across the app, provide the token `NG_SCROLLBAR_OPTIONS` with your custom options
 
 ```ts
 import { NgScrollbarModule, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
@@ -18,11 +18,11 @@ import { NgScrollbarModule, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
 })
 ```
 
-Here is the API for setting the default options for scrollbar components across the app
+Here is a table for `NgScrollbarOptions`:
 
 
-| Name                          | Default value   | Description                                                          |
-| ----------------------------- | --------------- | -------------------------------------------------------------------- |
+| Name                        | Default value   | Description                                                          |
+| --------------------------- | --------------- | -------------------------------------------------------------------- |
 | **track**                   | `vertical`      | Directions to track `horizontal`, `vertical`, `all`                  |
 | **position**                | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`  |
 | **visibility**              | `native`        | Scrollbar visibility `native`, `hover`, `always`                     |
