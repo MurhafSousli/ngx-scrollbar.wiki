@@ -40,10 +40,6 @@ If the above CSS variables are not enough, you can set custom classes to overrid
   }
   .scrollbar-thumb {
     background-color: rgba(161, 27, 27, 0.4);
-    &:hover,
-    &:active {
-      background-color: rgba(161, 27, 27, 0.7);
-    }
   }
 }
 ```
