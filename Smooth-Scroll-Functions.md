@@ -1,4 +1,4 @@
-The smooth scroll function returns a promise that resolves when scrolling reaches the point or target.
+The following smooth scroll function returns a promise that resolves when scrolling reaches the point or target
 
 ## Scroll to position
 
