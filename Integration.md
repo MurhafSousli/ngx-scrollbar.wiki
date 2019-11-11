@@ -34,7 +34,7 @@ The `scrollViewport` directive allows you to use a custom viewport element in yo
 
 ```html
 <ng-scrollbar>
-  <cdk-virtual-scroll-viewport itemSize="50" scrollViewPort>
+  <cdk-virtual-scroll-viewport itemSize="50" scrollViewport>
     <div *cdkVirtualFor="let item of items">{{item}}</div>
   </cdk-virtual-scroll-viewport>
 </ng-scrollbar>
