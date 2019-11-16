@@ -32,7 +32,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 - Ivy engine support
 - Auto-height
 
-## Compatiblity
+## Compatibility
 
 - This package doesn't support IE11
 - For **Angular < 8**, use the legacy version `ngx-scrollbar@4.2.0` (unsupported).
