@@ -33,7 +33,7 @@ import { NgScrollbarModule, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
 | **disabled**                | false           | Use the native scrollbars.                                           |
 | **trackClickScrollDuration**| 300             | The smooth scroll duration when a scrollbar is clicked.              |
 | **minThumbSize**            | 20              | The minimum scrollbar thumb size in px.                              |
-| **windowResizeDebounce**    | 0               | Debounce interval for detecting changes via window.resize event.     |
+| **windowResizeDebounce**    | 0               | Debounce interval for detecting changes via `window.resize` event.   |
 | **sensorDebounce**          | 0               | Debounce interval for detecting changes via `ResizeObserver`.        |
 | **sensorDisabled**          | false           | Whether `ResizeObserver` is disabled.                                |
 | **pointerEventsMethod**     | `viewport`      | The method used to detect scrollbar pointer-events, [read more](pointer-events). |
