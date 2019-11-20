@@ -53,4 +53,4 @@ In version 7, we introduced 2 ways of detecting pointer-events such as track cli
   </tbody>
 </table>
 
-**My recommendation**: If scrolling over scrollbar isn't important to you, then go with `pointerEventsMethod="scrollbar"`.
+#### My recommendation: If scrolling over scrollbar isn't important to you, then go with `pointerEventsMethod="scrollbar"`.
