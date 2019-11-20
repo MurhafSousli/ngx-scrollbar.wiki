@@ -59,7 +59,7 @@ In **version 7**, we added 2 ways for detecting the pointer-events
 
 ---
 
-> **My recommendation:** If scrolling over scrollbar isn't important to you, then go with `pointerEventsMethod="scrollbar"`.
+> **My recommendation:** If scrolling over scrollbar isn't a big deal, then go with `pointerEventsMethod="scrollbar"`.
 
 ---
 
