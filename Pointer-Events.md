@@ -1,7 +1,7 @@
 In version 7, we introduced 2 ways of detecting pointer-events such as track clicked and thumb drag events.
 
 ```html
-<ng-scrollbar pointerEventsMethod="viewport | scrollbar">
+<ng-scrollbar pointerEventsMethod="viewport || scrollbar">
 ```
 
 - `pointerEventsMethod="viewport"`, will detect pointer events using viewport's `mousemove`, `mousedown` and `mouseleave` events.
