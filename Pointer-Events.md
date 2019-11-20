@@ -13,8 +13,7 @@ In **version 7**, we added 2 ways for detecting the pointer-events
 
 - `pointerEventsMethod="scrollbar"`, will detect pointer events using scrollbar `mousedown`, `mouseenter` and `mouseleave` event.
 
-### In a nutshell, here are the pros and cons of each method:
-
+### In a nutshell, here are the pros and cons of each method with the `[appearance]` option:
 
 <table>
   <thead>
