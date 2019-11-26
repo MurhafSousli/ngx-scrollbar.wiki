@@ -49,7 +49,7 @@ Here is `ng-scrollbar` component inputs and outputs table:
 | **[disabled]**                 | `false`         | Disable the custom scrollbars and use the native ones instead.      |
 | **[trackClickScrollDuration]** | 300             | The smooth scroll duration when a scrollbar is clicked.             |
 | **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
-| **[scrollAuditTime]**          | 0               | Throttle scroll event.                                              |
+| **[scrollAuditTime]**          | 0               | Throttle scroll event in ms.                                        |
 | **[sensorDebounce]**           | 0               | Debounce interval for detecting changes via `ResizeObserver`.       |
 | **[sensorDisabled]**           | false           | Whether `ResizeObserver` is disabled.                               |
 | **[pointerEventsMethod]**     | `viewport`      | The method used to detect scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
