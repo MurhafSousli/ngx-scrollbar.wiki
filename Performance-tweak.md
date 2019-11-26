@@ -7,7 +7,7 @@ You should tweak the scroll event when:
 
 ## Usage
 
-You can throttle the scroll event using the `scrollAuditTime` option, `20` millisecond seems to be a reasonable value.
+You can throttle the scroll event using the `scrollAuditTime` option, `20` milliseconds seems to be a reasonable value.
 
 **Example:**
 
