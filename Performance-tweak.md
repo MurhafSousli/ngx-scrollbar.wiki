@@ -1,9 +1,9 @@
-By default, the scroll event is used to do the calculation and renders the custom scrollbars.
+By default, the scroll event is used to do the calculation and render the custom scrollbars.
 
-You should tweak the scroll event when:
+You would want to tweak the scroll event if:
 
 - It is not performing well on low-end devices.
-- You have a complex design where every framerate is needed to keep your app performant.
+- You have a complex design and you need every framerate.
 
 ## Usage
 
