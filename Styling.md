@@ -1,4 +1,4 @@
-It is super easy to customize your scrollbars styles using the CSS variables
+The scrollbars can be easily customized using the CSS variables
 
 ```html
 <ng-scrollbar class="my-scrollbar">
@@ -24,7 +24,7 @@ Here are all available CSS variables:
 }
 ```
 
-If the above CSS variables are not enough, you can set custom classes to override the styles, here is an example:
+If the CSS variables are not enough, custom classes can be used to override the styles, here is an example:
 
 ```html
 <ng-scrollbar trackClass="scrollbar" thumbClass="scrollbar-thumb">
