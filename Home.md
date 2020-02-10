@@ -24,7 +24,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 - Super easy to use
 - Native scrolling mechanism
 - Highly customizable
-- Smooth scroll
+- Smooth scroll-to functions
 - Reached events
 - Resize sensor
 - Easy integration
