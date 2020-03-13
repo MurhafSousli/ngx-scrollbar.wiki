@@ -18,6 +18,20 @@ import { NgScrollbarModule, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
 })
 ```
 
+### UPDATE: In version >=7.2.0 you can use `withConfig` function to set the global config
+
+```ts
+import { NgScrollbarModule } from 'ngx-scrollbar';
+
+@NgModule({
+  imports: [
+    NgScrollbarModule.withConfig({
+       // ...
+    });
+  ]
+})
+```
+
 #### Global options API (`NgScrollbarOptions`)
 
 
