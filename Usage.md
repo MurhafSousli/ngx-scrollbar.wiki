@@ -52,7 +52,9 @@ Here is `ng-scrollbar` component inputs and outputs table:
 | **[scrollAuditTime]**          | 0               | Throttle scroll event in ms.                                        |
 | **[sensorDebounce]**           | 0               | Debounce interval for detecting changes via `ResizeObserver`.       |
 | **[sensorDisabled]**           | false           | Whether `ResizeObserver` is disabled.                               |
-| **[pointerEventsMethod]**     | `viewport`      | The method used to detect scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
-| **[pointerEventsDisabled]**   | false           | Enable/disable the scrollbar track clicked and thumb dragged events. |
+| **[pointerEventsMethod]**      | `viewport`      | The method used to detect scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
+| **[pointerEventsDisabled]**    | false           | Enable/disable the scrollbar track clicked and thumb dragged events.|
+| **[autoHeightDisabled]**       | false           | Whether to set component height to content height.                  |
+| **[autoWidthDisabled]**        | true            | Whether to set component width to content width.                    |
 | **(updated)**                  | -               | Output that emits when the scrollbar component is updated.          |
 
