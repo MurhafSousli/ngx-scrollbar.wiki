@@ -33,6 +33,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 - Universal support
 - Ivy engine support
 - Auto-height
+- Auto-width
 
 ## Compatibility
 
