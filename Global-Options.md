@@ -53,3 +53,5 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 | **sensorDisabled**          | false           | Whether `ResizeObserver` is disabled.                                |
 | **pointerEventsMethod**     | `viewport`      | The method used to detect scrollbar pointer-events, [read more](pointer-events). |
 | **pointerEventsDisabled**   | false           | Enable/disable the scrollbar track clicked and thumb dragged events. |
+| **autoHeightDisabled**      | false           | Whether to set component height to content height.                   |
+| **autoWidthDisabled**       | true            | Whether to set component width to content width.                     |
