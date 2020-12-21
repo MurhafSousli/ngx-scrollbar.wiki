@@ -1,3 +1,5 @@
+# Regarding the scroll event
+
 By default, the scroll event is used to do the calculation and render the custom scrollbars.
 
 You would want to tweak the scroll event if:
@@ -42,3 +44,11 @@ import { NgScrollbarModule, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
 ```
 
 _This option is available in `ngx-scrollbar >= v7.1.0`_
+
+# Regarding the `auto-height` and `auto-width` features
+
+When any of these features is turned on, the scrollbar will re-calculate when the component size or the content size change
+
+So if the scrollbar is used with other libraries that frequently change the content or the component size, it could cause a performance issue, therefore, you should turned them off.
+
+For example when using it is being used with a virtual scroll library.
