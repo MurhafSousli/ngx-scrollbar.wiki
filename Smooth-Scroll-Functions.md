@@ -77,8 +77,8 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 The same can be done from component code using the `@ViewChild` decorator
 
 ```ts
-@ViewChild(NgScrollbar, { static: true }) scrollable: NgScrollbar;
-@ViewChild('comments', { static: true }) commentsSection: ElementRef;
+@ViewChild(NgScrollbar) scrollable: NgScrollbar;
+@ViewChild('comments') commentsSection: ElementRef;
 
 scrollToCommentsSection() {
   this.scrollable.scrollToElement(this.commentsSection);
