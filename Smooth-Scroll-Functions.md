@@ -47,7 +47,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 ### Scroll to a specific element by a selector
 
 ```html
-<ng-scrollbar #scrollbale>
+<ng-scrollbar #scrollable>
   <div id="..."></div>
   <div id="..."></div>
   <div id="..."></div>
@@ -55,7 +55,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
   <div #footer></div>
 </ng-scrollbar>
 
-<button (click)="scrollbale.scrollToElement('#comments')">Comments Section</button>
+<button (click)="scrollable.scrollToElement('#comments')">Comments Section</button>
 
 <button (click)="scrollable.scrollToElement(footer)">Scroll to footer</button>
 ```
@@ -63,7 +63,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 ### Scroll to a specific element by element reference
 
 ```html
-<ng-scrollbar #scrollbale>
+<ng-scrollbar #scrollable>
   <div #intro></div>
   <div #title></div>
   <div #body></div>
@@ -71,7 +71,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
   <div #author></div>
 </ng-scrollbar>
 
-<button (click)="scrollbale.scrollToElement(comments)">Usage Section</button>
+<button (click)="scrollable.scrollToElement(comments)">Usage Section</button>
 ```
 
 The same can be done from component code using the `@ViewChild` decorator
