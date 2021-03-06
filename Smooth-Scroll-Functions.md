@@ -71,7 +71,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
   <div #author></div>
 </ng-scrollbar>
 
-<button (click)="scrollable.scrollToElement(comments)">Usage Section</button>
+<button (click)="scrollable.scrollToElement(comments)">Comments Section</button>
 ```
 
 The same can be done from component code using the `@ViewChild` decorator
