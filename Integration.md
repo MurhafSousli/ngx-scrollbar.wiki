@@ -1,4 +1,7 @@
-The `scrollViewport` directive allows you to use a custom viewport element in your template. It is used for integration with other libraries where the viewport can be another component or directive
+The `scrollViewport` directive allows you to use a custom viewport element in your template. It is used for integration with other libraries where the viewport can be another component or directive.
+
+ > **Note:** Some external libraries can cause the scrollbar to recalculate very frequently when it scrolls, which can result in flickering behaviour (like the CDK virtual scroll viewport).
+   To avoid this, set `[autoHeightDisabled]="true"`
  
 ### Basic usage
 
@@ -31,6 +34,7 @@ The `scrollViewport` directive allows you to use a custom viewport element in yo
 ```
 
 ### Integrate with [CDK VirtualScroll](https://material.angular.io/cdk/scrolling/overview#virtual-scrolling).
+
 
 ```html
 <ng-scrollbar>
