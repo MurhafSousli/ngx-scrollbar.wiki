@@ -1,4 +1,6 @@
-To use `NgScrollbar` scroll event, you will need to get the component reference from the template. this can be done using the `@ViewChild` decorator
+It was intentional not to provide a scroll event output on `NgScrollbar` component because it would cause the change detection to fire very rapidly which would cause a performance issue.
+
+To use the scroll event, you will need to get the component reference from the template. this can be done using the `@ViewChild` decorator
 
 **Example:** Subscribe to the scroll event
 
