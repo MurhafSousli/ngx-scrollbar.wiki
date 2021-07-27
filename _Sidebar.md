@@ -4,6 +4,7 @@
 - [Global Options](global-options)
 - [Pointer Events](pointer-events)
 - [Scroll Event](scroll-event)
+- [Updated Event](updated-event)
 - [Smooth Scroll Functions](smooth-scroll-functions)
 - [Performance tweak](Performance-tweak)
 - [Integration](integration)
