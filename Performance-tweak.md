@@ -1,13 +1,8 @@
 # Regarding the scroll event
 
-By default, the scroll event is used to do the calculation and render the custom scrollbars.
+By default, the scroll event is used to do the necessary calculation to display the custom scrollbars.
 
-You would want to tweak the scroll event if:
-
-- It is not performing well on low-end devices.
-- You have a complex design and you need every framerate.
-
-## Usage
+You may want to tweak the scroll event if it is not performing well on low-end devices.
 
 You can throttle the scroll event using the `scrollAuditTime` option, `20` milliseconds seems to be a reasonable value.
 
@@ -23,7 +18,7 @@ Set the option `[scrollAuditTime]` for a specific scrollbar component.
 
 **Example:**
 
-Set the option for all custom scrollbars using the global options.
+Set the `scrollAuditTime` option for all custom scrollbars using the global options.
 
 ```ts
 import { NgScrollbarModule, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
@@ -51,4 +46,4 @@ When any of these features is turned on, the scrollbar will re-calculate when th
 
 So if the scrollbar is used with other libraries that frequently change the content or the component size, it could cause a performance issue, therefore, you should turn them off.
 
-For example when using it is being used with a virtual scroll library.
+For example when using it is being used with a virtual scroll library e.g. `[autoHeightDisabled]="true"` (which is already disabled by default).
