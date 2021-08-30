@@ -44,7 +44,6 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 | **viewClass**               | *null*          | Add custom class to the viewport element.                            |
 | **trackClass**              | *null*          | Add custom class to scrollbar track elements.                        |
 | **thumbClass**              | *null*          | Add custom class to scrollbar thumbnail elements.                    |
-| **disabled**                | false           | Use the native scrollbars.                                           |
 | **trackClickScrollDuration**| 300             | The smooth scroll duration when a scrollbar is clicked.              |
 | **minThumbSize**            | 20              | The minimum scrollbar thumb size in px.                              |
 | **scrollAuditTime**         | 0               | Throttle scroll event in ms.                                         |
