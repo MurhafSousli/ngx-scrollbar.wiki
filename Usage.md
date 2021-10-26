@@ -24,7 +24,7 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 In your template
 
 ```html
-<ng-scrollbar>
+<ng-scrollbar style="height: 300px">
   <!-- content -->
 </ng-scrollbar>
 ```
