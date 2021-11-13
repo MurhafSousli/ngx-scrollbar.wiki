@@ -55,6 +55,6 @@ Here is `ng-scrollbar` component inputs and outputs table:
 | **[pointerEventsMethod]**      | `viewport`      | The method used to detect scrollbar pointer-events, [read more](https://github.com/MurhafSousli/ngx-scrollbar/wiki/pointer-events). |
 | **[pointerEventsDisabled]**    | false           | Enable/disable the scrollbar track clicked and thumb dragged events.|
 | **[autoHeightDisabled]**       | true            | Whether to set component height to content height.                  |
-| **[autoWidthDisabled]**        | false           | Whether to set component width to content width.                    |
+| **[autoWidthDisabled]**        | true            | Whether to set component width to content width.                    |
 | **(updated)**                  | -               | Output that emits when the scrollbar component is updated.          |
 
