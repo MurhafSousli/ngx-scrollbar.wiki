@@ -28,6 +28,7 @@ In your template
   <!-- content -->
 </ng-scrollbar>
 ```
+You'll need to set the height of the scrollbar component manually, or enable the auto height feature by setting `autoHeightDisabled` to false.
 
 - Try it online using this [stackblitz example](https://stackblitz.com/edit/ngx-scrollbar)
 
