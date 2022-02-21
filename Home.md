@@ -17,7 +17,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 
 ### 📚 Get started with the [usage chapter](usage) 📚
 
-#### ⭐ If you think this project is helpful, please give it a star ⭐
+#### ⭐ If you like this project, please give it a star ⭐
 
 ## Features
 
