@@ -42,8 +42,8 @@ _This option is available in `ngx-scrollbar >= v7.1.0`_
 
 # Regarding the `auto-height` and `auto-width` features
 
-When any of these features is turned on, the scrollbar will re-calculate when the component size or the content size change
+When any of these features is turned on, the scrollbar will re-calculate when the component size or the content size change.
 
-So if the scrollbar is used with other libraries that frequently change the content or the component size, it could cause a performance issue, therefore, you should turn them off.
+If the scrollbar is used with other library that frequently changes the content or the component size, it could cause a performance issue, therefore, you should turn them off.
 
-For example when using it is being used with a virtual scroll library e.g. `[autoHeightDisabled]="true"` (which is already disabled by default).
+For example when using it with a virtual scroll library, you should set `[autoHeightDisabled]="true"` (which is already disabled by default).
