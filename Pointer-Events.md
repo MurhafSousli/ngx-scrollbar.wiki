@@ -1,12 +1,7 @@
-> **Background:** In version 4, we were using scrollbar's native element events for `click`, `hover` and `drag` functions. we had one tiny issue that we were unable to scroll when the mouse is over the scrollbar because it is blocking the viewport.
-
-> **Background:** In version 5, we changed that and used the viewport events for `click`, `hover` and `drag` functions
----
-
-In **version 7**, we added 2 ways for detecting the pointer-events
+There are 2 methods to detect pointer events
 
 ```html
-<ng-scrollbar pointerEventsMethod="viewport || scrollbar">
+<ng-scrollbar pointerEventsMethod="viewport">
 ```
 
 - `pointerEventsMethod="viewport"`, will detect pointer events using viewport's `mousemove`, `mousedown` and `mouseleave` events.
