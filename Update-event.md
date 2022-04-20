@@ -1,7 +1,7 @@
 The `NgScrollbar` component has an output `(updated)` which emits when:
 
-- After its view is initialised
-- Any of its inputs change
+- After its view is initialized
+- Setting new options (_e.g. an input is changed)
 - Resize sensor emitted (_e.g. the content size is changed_)
 
 **Example:** Fire an event when the vertical scrollbar becomes scrollable _(vertical scrollbar becomes visible)_
