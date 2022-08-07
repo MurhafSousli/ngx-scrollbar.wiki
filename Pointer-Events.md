@@ -1,3 +1,5 @@
+The pointer-events here means the method this library use to detect the dragging of the scrollbar and the hover effect on the scrollbar
+
 There are 2 methods to detect pointer events
 
 ```html
