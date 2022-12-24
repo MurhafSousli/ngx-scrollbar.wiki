@@ -24,11 +24,16 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 In your template
 
 ```html
+<!-- By default, height should be set on the component manually -->
 <ng-scrollbar style="height: 300px">
-  <!-- content -->
+  <!-- ... -->
+</ng-scrollbar>
+
+<!-- Automatically set the height to fit the content -->
+<ng-scrollbar autoHeightDisabled="false">
+  <!-- ... -->
 </ng-scrollbar>
 ```
-You'll need to set the height of the scrollbar component manually, or enable the auto height feature by setting `autoHeightDisabled` to false.
 
 - Try it online using this [stackblitz example](https://stackblitz.com/edit/ngx-scrollbar)
 
