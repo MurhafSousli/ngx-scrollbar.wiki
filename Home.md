@@ -15,7 +15,7 @@
 
 Custom overlay-scrollbars with native scrolling mechanism for Angular.
 
-### 📚 Get started with the [usage chapter](usage) 📚
+### 📚 [Get started](https://github.com/MurhafSousli/ngx-scrollbar/wiki/usage) 📚
 
 #### ⭐ If you like this project, please give it a star ⭐
 
