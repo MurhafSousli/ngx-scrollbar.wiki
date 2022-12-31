@@ -12,7 +12,6 @@
   - [CDK Virtual Scroll](Integration#integrate-with-cdk-virtualscroll)
   - [CDK Drag and Drop](Integration#integrate-with-cdk-drag-and-drop)
 - [Reached events](reached-events)
-- [Development](development)
 
 ---
 
