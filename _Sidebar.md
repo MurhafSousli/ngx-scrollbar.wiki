@@ -13,7 +13,6 @@
   - [CDK Drag and Drop](Integration#integrate-with-cdk-drag-and-drop)
 - [Reached events](reached-events)
 - [Development](development)
-- [Migration Guide (v4 to v5)](migration-guide)
 
 ---
 
