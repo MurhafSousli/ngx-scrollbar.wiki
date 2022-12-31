@@ -1,10 +1,19 @@
-The reached event is an addon feature to extend `NgScrollbar` component via `NgScrollbarReachedModule`.
+The reached event is an addon feature (directive) to extend `NgScrollbar` component via `NgScrollbarReachedModule`.
 
 Once imported, reached outputs become available to use
 
 ### Usage
 
-Import `NgScrollbarReachedModule` in your module
+`NgScrollbarReachedModule` provides 4 standalone directives: 
+
+- `(reachedTop)`
+- `(reachedBottom)`
+- `(reachedStart)`
+- `(reachedEnd)`
+
+When using any of the above directives, you will be able to set the offset using `[reachedOffset]` input.
+
+**Example**
 
 ```ts
 import { NgScrollbarModule } from 'ngx-scrollbar';
@@ -33,11 +42,11 @@ export class FooComponent {
 }
 ```
 
-`NgScrollbarReachedModule` provides 4 directives: 
 
-- `(reachedTop)`
-- `(reachedBottom)`
-- `(reachedStart)`
-- `(reachedEnd)`
-
-When using any of the above directives, `[reachedOffset]` is an input used to set the scroll offset.
+| Name                        | Description                                                          |
+| --------------------------- | -------------------------------------------------------------------- |
+| **(reachedTop)**            | A stream that emits when scroll has reached the top.                 |
+| **(reachedBottom)**         | A stream that emits when scroll has reached the bottom.              |
+| **(reachedStart)**          | A stream that emits when scroll has reached the left (right in RTL)  |
+| **(reachedEnd)**            | A stream that emits when scroll has reached the right (left in RTL)  |
+| **[reachedOffset]**         | reached offset, default 0                                            |
