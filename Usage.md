@@ -37,6 +37,16 @@ In your template
 
 - Try it online using this [stackblitz example](https://stackblitz.com/edit/ngx-scrollbar)
 
+If you need to get hold of the scrollable element of the component, you can add a child element and then assign it with `scrollViewport` directive
+
+```html
+<ng-scrollbar>
+  <div scrollViewport>
+     <!-- CONTENT -->
+  </div>
+</ng-scrollbar>
+```
+
 ## Options
 
 > You can set global options for all scrollbars across your app, see the [global options](global-options) chapter.
