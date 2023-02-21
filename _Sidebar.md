@@ -9,6 +9,7 @@
 - [Performance tweak](Performance-tweak)
 - [Integration](integration)
   - [Infinite Scroll](Integration#integrate-with-ngx-infinite-scroll)
+  - [CDK Scrollable](Integration#integrate-with-cdk-scrollable)
   - [CDK Virtual Scroll](Integration#integrate-with-cdk-virtualscroll)
   - [CDK Drag and Drop](Integration#integrate-with-cdk-drag-and-drop)
 - [Reached events](reached-events)
