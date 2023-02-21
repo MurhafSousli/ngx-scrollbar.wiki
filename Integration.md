@@ -33,6 +33,18 @@ The `scrollViewport` directive allows you to use a custom viewport element in yo
 </ng-scrollbar>
 ```
 
+### Integrate with [CDK Scrollable](https://material.angular.io/cdk/scrolling/overview#cdkscrollable-and-scrolldispatcher)
+
+If you need to get hold of the scrollable element of the component, you can add a child element and then assign it with `scrollViewport` directive
+
+```html
+<ng-scrollbar>
+  <div scrollViewport cdkScrollable>
+     <!-- CONTENT -->
+  </div>
+</ng-scrollbar>
+```
+
 ### Integrate with [CDK VirtualScroll](https://material.angular.io/cdk/scrolling/overview#virtual-scrolling).
 
 
