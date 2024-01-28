@@ -1,44 +1,46 @@
-Smooth scroll feature is built-in `NgScrollbar` component, but if you like to use this feature outside `NgScrollbar` component, then use `SmoothScrollModule` which is available as an independent module and it allows you to use smooth scroll functions on any scrollable element.
+Smooth scroll feature is built-in `NgScrollbar` component, but if you like to use this feature outside `NgScrollbar` component, then use `SmoothScroll`directive which is available independently and it allows you to use smooth scroll functions on any scrollable element.
 
-**SmoothScrollModule** provides: 
+The package provides: 
 
 - `SmoothScroll` a directive for template usage
 - `SmoothScrollManager` a service for code usage
 
 
-### Usage
+### Directive Usage
 
-Import `SmoothScrollModule` in your module
+Import `SmoothScroll` in your component the use the directive on your scrollable element
 
 ```ts
-import { SmoothScrollModule } from 'ngx-scrollbar/smooth-scroll';
+@Component({
+  standalone: true,
+  selector: 'my-app',
+  template: `
+    <div smoothScroll #scrollable="smoothScroll" class="scrollable-container">
+      <div>{{scrollableContent}}</div>
+    </div>
 
-@NgModule({
-  imports: [
-    SmoothScrollModule
-  ]
+    <button (click)="scrollable.scrollTo({ bottom: 0, duration: 500 })">Scroll to bottom</button>
+  `,
+  imports: [SmoothScroll]
 })
 ```
 
-### `SmoothScroll` directive example
 
-```html
-<div smoothScroll #scrollable="smoothScroll" class="scrollable-container">
-  <div>{{scrollableContent}}</div>
-</div>
-
-<button (click)="scrollable.scrollTo({ bottom: 0, duration: 500 })">Scroll to bottom</button>
-```
-
-### `SmoothScrollManager` service example
+### Service Usage
 
 ```ts
 @Component({...})
 export class FooComponent {
-  constructor(private el: ElementRef, private smoothScroll: SmoothScrollManager) {
-  }
-  scrollTop() {
-    this.smoothScroll.scrollTo(this.el.nativeElement, { top: 0, duration: 800 });
+  
+  // A reference to the smooth scroll service
+  readonly smoothScroll: SmoothScrollManager = inject(SmoothScrollManager);
+
+  // A reference to a scrollable element (in this example it is the host element)
+  readonly scrollableElement: HTMLElement = inject(ElementRef).nativeElement;
+  
+
+  scrollToTop(): void {
+    this.smoothScroll.scrollTo(this.scrollableElement, { top: 0, duration: 800 });
   }
 }
 ```
