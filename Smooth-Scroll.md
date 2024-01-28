@@ -14,14 +14,14 @@ Import `SmoothScroll` in your component the use the directive on your scrollable
 @Component({
   standalone: true,
   selector: 'my-app',
+  imports: [SmoothScroll],
   template: `
     <div smoothScroll #scrollable="smoothScroll" class="scrollable-container">
       <div>{{scrollableContent}}</div>
     </div>
 
     <button (click)="scrollable.scrollTo({ bottom: 0, duration: 500 })">Scroll to bottom</button>
-  `,
-  imports: [SmoothScroll]
+  `
 })
 ```
 
