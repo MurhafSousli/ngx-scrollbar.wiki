@@ -38,7 +38,6 @@ export class FooComponent {
   // A reference to a scrollable element (in this example it is the host element)
   readonly scrollableElement: HTMLElement = inject(ElementRef).nativeElement;
   
-
   scrollToTop(): void {
     this.smoothScroll.scrollTo(this.scrollableElement, { top: 0, duration: 800 });
   }
