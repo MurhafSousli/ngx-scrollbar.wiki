@@ -67,7 +67,7 @@ The inner div that wraps the content is important to make the scrollbar work pro
 
 > You can set global options for all scrollbars across your app, see the [global options](global-options) chapter.
 
-The following are the available inputs and outputs of `<ng-scrollbar>`
+`<ng-scrollbar>` has the following are the inputs / outputs:
 
 | Name                           | Default value   | Description                                                         |
 | ------------------------------ | --------------- | ------------------------------------------------------------------- |
@@ -86,7 +86,7 @@ The following are the available inputs and outputs of `<ng-scrollbar>`
 | **(afterUpdate)**              | -               | Output that emits when the scrollbar component is updated.          |
 
 
-The following are the available inputs and outputs of `<ng-scrollbar extendedViewport>`
+`<ng-scrollbar extendedViewport>` extends `<scrollbar>` with the following inputs:
 
 
 | Name                           | Default value   | Description                                                         |
