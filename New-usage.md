@@ -31,12 +31,12 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 
 ---
 
-### Select a custom viewport element
+## Advanced usage: select a custom viewport element
 
 The `externalViewport` directve allows you to select another element as the viewport, you can select an external viewport using the `scrollViewport` directive or if the element is inaccessible from the template, you can pass its selector as the directive value `[externalViewport]=".my-custom-viewport"`.
 
 
-#### Example of an external viewport using `scrollViewport` directive:
+### Example of an external viewport using `scrollViewport` directive:
 
 ```html
 <ng-scrollbar externalViewport>
@@ -48,7 +48,7 @@ The `externalViewport` directve allows you to select another element as the view
 </ng-scrollbar>
 ```
 
-#### Example of an external viewport by passing a selector to `externalViewport` directive:
+### Example of an external viewport by passing a selector to `externalViewport` directive:
 
 
 ```html
@@ -74,6 +74,7 @@ The inner div that wraps the content is crucial for the scrollbar component to w
 </ng-scrollbar>
 ```
 
+This makes it possible to integrate with 3rd party library where content is inaccessible in the template.
 
 ## Options
 
@@ -104,7 +105,7 @@ The inner div that wraps the content is crucial for the scrollbar component to w
 
 ### NgScrollbarExt options
 
-`<ng-scrollbar externalViewport>` extends `<scrollbar>` with the following inputs:
+`<ng-scrollbar externalViewport>` extends `<ng-scrollbar>` with the following inputs:
 
 
 | Name                           | Default value   | Description                                                         |
