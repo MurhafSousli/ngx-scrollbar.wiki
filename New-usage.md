@@ -16,52 +16,64 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 @Component({
   standalone: true,
   selector: 'app-root',
-  template: `
-    <ng-scrollbar>
-      Content goes here
-    </ng-scrollbar>
-  `,
+  templateUrl: './app.html',
   imports: [
     NgScrollbarModule
   ]
 })
 ```
 
-
-- Try it online using this [stackblitz example](https://stackblitz.com/edit/ngx-scrollbar)
-
-
-The scrollable element is the component element itself.
+```html
+<ng-scrollbar>
+  <!-- content goes here -->
+</ng-scrollbar>
+```
 
 ---
 
-Use a custom viewport element
+### Select a custom viewport element
 
-`extendedViewport` directve allows you to select another element as the viewport, you can mark the element as a viewport using the `scrollViewport` or by passing the viewport selector using `viewportSelector` input.
+The `externalViewport` directve allows you to select another element as the viewport, you can select an external viewport using the `scrollViewport` directive or if the element is inaccessible from the template, you can pass its selector as the directive value `[externalViewport]=".my-custom-viewport"`.
 
-If you need to get hold of the scrollable element of the component, you can add a child element and then assign it with `scrollViewport` directive
+
+#### Example of an external viewport using `scrollViewport` directive:
 
 ```html
 <ng-scrollbar externalViewport>
   <div scrollViewport>
     <div>
+       <!-- content goes here -->
+    </div>
+  </div>
+</ng-scrollbar>
+```
+
+#### Example of an external viewport by passing a selector to `externalViewport` directive:
+
+
+```html
+<ng-scrollbar externalViewport=".my-custom-viewport">
+  <div class="my-custom-viewport">
+    <div>
+       <!-- content goes here -->
+    </div>
+  </div>
+</ng-scrollbar>
+```
+
+
+The inner div that wraps the content is crucial for the scrollbar component to work properly. by default the first child element will be automatically assigned as the content wrapper element. however, optionally you can select a custom content wrapper using the input `[externalContentWrapper]`
+
+```html
+<ng-scrollbar externalViewport=".my-custom-viewport" externalContentWrapper=".my-custom-content-wrapper">
+  <div class="my-custom-viewport">
+    <div class="my-custom-content-wrapper">
        Content goes here
     </div>
   </div>
 </ng-scrollbar>
 ```
 
-The inner div that wraps the content is important to make the scrollbar work properly.
-
-```html
-<ng-scrollbar externalViewport>
-  <div scrollViewport>
-    <div>
-       Content goes here
-    </div>
-  </div>
-</ng-scrollbar>
-```
 
 ## Options
 
