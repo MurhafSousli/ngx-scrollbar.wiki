@@ -42,7 +42,7 @@ Use a custom viewport element
 If you need to get hold of the scrollable element of the component, you can add a child element and then assign it with `scrollViewport` directive
 
 ```html
-<ng-scrollbar extendedViewport>
+<ng-scrollbar externalViewport>
   <div scrollViewport>
     <div>
        Content goes here
@@ -54,7 +54,7 @@ If you need to get hold of the scrollable element of the component, you can add 
 The inner div that wraps the content is important to make the scrollbar work properly.
 
 ```html
-<ng-scrollbar extendedViewport>
+<ng-scrollbar externalViewport>
   <div scrollViewport>
     <div>
        Content goes here
