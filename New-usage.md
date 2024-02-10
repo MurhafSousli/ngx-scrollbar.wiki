@@ -110,6 +110,6 @@ This makes it possible to integrate with 3rd party library where content is inac
 
 | Name                           | Default value   | Description                                                         |
 | ------------------------------ | --------------- | ------------------------------------------------------------------- |
-| **[extendedViewport]**         | *null*          | External viewport selector                                          |
+| **[externalViewport]**         | *null*          | External viewport selector                                          |
 | **[externalContentWrapper]**   | *null*          | External content wrapper selector                                   |
 | **[externalSpacer]**           | *null*          | External spacer selector used for calculating content dimensions only |
