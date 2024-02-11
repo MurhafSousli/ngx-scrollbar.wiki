@@ -62,7 +62,7 @@ The `externalViewport` directve allows you to select another element as the view
 ```
 
 
-The inner div that wraps the content is crucial for the scrollbar component to work properly. by default the first child element will be automatically assigned as the content wrapper element. however, optionally you can select a custom content wrapper using the input `[externalContentWrapper]`
+The inner div that wraps the content is **crucial** for the scrollbar component to work properly. by default the first child element will be automatically assigned as the content wrapper element. however, optionally you can select a custom content wrapper using the input `[externalContentWrapper]`
 
 ```html
 <ng-scrollbar externalViewport=".my-custom-viewport"
