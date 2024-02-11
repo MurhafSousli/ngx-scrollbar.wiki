@@ -29,6 +29,28 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 </ng-scrollbar>
 ```
 
+### NgScrollbar API
+
+`<ng-scrollbar>` has the following are the inputs / outputs:
+
+| Name                           | Default value   | Description                                                         |
+| ------------------------------ | --------------- | ------------------------------------------------------------------- |
+| **[track]**                    | `vertical`      | Directions to track `horizontal`, `vertical`, `all`.                |
+| **[position]**                 | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`.|
+| **[visibility]**               | `native`        | Scrollbar visibility `native`, `hover`, `always`.                   |
+| **[appearance]**               | `compact`       | Scrollbar appearance `standard`, `compact`.                         |
+| **[trackClass]**               | *null*          | Add custom class to scrollbars' tracks.                             |
+| **[thumbClass]**               | *null*          | Add custom class to scrollbars' thumbnails.                         |
+| **[trackClickDuration]**       | 50              | The smooth scroll step duration when a scrollbar is clicked.        |
+| **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
+| **[sensorDebounceTime]**       | 0               | Debounce time used for detecting changes size changes.              |
+| **[disableSensor]**            | false           | Whether `ResizeObserver` is disabled.                               |
+| **[disablePointerEvents]**     | false           | Enable/disable the scrollbar track clicked and thumb dragged events.|
+| **(onInit)**                   | -               | Output that emits when the scrollbar component is initialized.      |
+| **(afterUpdate)**              | -               | Output that emits when the scrollbar component is updated.          |
+| **scrollTo(options)**          |                 | Scroll function that returns a promise that resolves when scroll is reached. |
+| **scrollToElement(target, options?)** | -        | Scroll function that returns a promise that resolves when scroll is reached. |
+
 ---
 
 ## Advanced usage: select a custom viewport element
@@ -75,35 +97,12 @@ The inner div that wraps the content is **crucial** for the scrollbar component 
 </ng-scrollbar>
 ```
 
-This makes it possible to integrate with 3rd party library where content is inaccessible in the template.
+This makes it possible to integrate the scrollbar with 3rd party library where the viewport / content wrapper elements are inaccessible from the template.
 
 ## Options
 
 > You can set global options for all scrollbars across your app, see the [global options](global-options) chapter.
 
-
-
-### NgScrollbar API
-
-`<ng-scrollbar>` has the following are the inputs / outputs:
-
-| Name                           | Default value   | Description                                                         |
-| ------------------------------ | --------------- | ------------------------------------------------------------------- |
-| **[track]**                    | `vertical`      | Directions to track `horizontal`, `vertical`, `all`.                |
-| **[position]**                 | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`.|
-| **[visibility]**               | `native`        | Scrollbar visibility `native`, `hover`, `always`.                   |
-| **[appearance]**               | `compact`       | Scrollbar appearance `standard`, `compact`.                         |
-| **[trackClass]**               | *null*          | Add custom class to scrollbars' tracks.                             |
-| **[thumbClass]**               | *null*          | Add custom class to scrollbars' thumbnails.                         |
-| **[trackClickDuration]**       | 50              | The smooth scroll step duration when a scrollbar is clicked.        |
-| **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
-| **[sensorDebounceTime]**       | 0               | Debounce time used for detecting changes size changes.              |
-| **[disableSensor]**            | false           | Whether `ResizeObserver` is disabled.                               |
-| **[disablePointerEvents]**     | false           | Enable/disable the scrollbar track clicked and thumb dragged events.|
-| **(onInit)**                   | -               | Output that emits when the scrollbar component is initialized.      |
-| **(afterUpdate)**              | -               | Output that emits when the scrollbar component is updated.          |
-| **scrollTo(options)**          |                 | Scroll function that returns a promise that resolves when scroll is reached. |
-| **scrollToElement(target, options?)** | -        | Scroll function that returns a promise that resolves when scroll is reached. |
 
 
 ### NgScrollbarExt API
