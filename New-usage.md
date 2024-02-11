@@ -68,7 +68,7 @@ The inner div that wraps the content is crucial for the scrollbar component to w
 <ng-scrollbar externalViewport=".my-custom-viewport" externalContentWrapper=".my-custom-content-wrapper">
   <div class="my-custom-viewport">
     <div class="my-custom-content-wrapper">
-       Content goes here
+       <!-- content goes here -->
     </div>
   </div>
 </ng-scrollbar>
