@@ -112,4 +112,4 @@ This makes it possible to integrate with 3rd party library where content is inac
 | ------------------------------ | --------------- | ------------------------------------------------------------------- |
 | **[externalViewport]**         | *null*          | External viewport selector                                          |
 | **[externalContentWrapper]**   | *null*          | External content wrapper selector                                   |
-| **[externalSpacer]**           | *null*          | External spacer selector used for calculating content dimensions only |
+| **[externalSpacer]**           | *null*          | External spacer selector used for calculating content dimensions instead of using the content wrapper (useful for virtual scroll libraries) |
