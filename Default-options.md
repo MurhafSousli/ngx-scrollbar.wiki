@@ -16,7 +16,7 @@ export const appConfig: ApplicationConfig = {
 };
 ```
 
-#### Global options API (`NgScrollbarOptions`)
+### NgScrollbarOptions API
 
 
 | Name                        | Default value   | Description                                                          |
