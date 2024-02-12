@@ -29,7 +29,7 @@ export const appConfig: ApplicationConfig = {
 | **thumbClass**              | *null*          | Add a class to scrollbar thumbnail elements.                         |
 | **trackClickDuration**      | 50              | The smooth scroll step duration when a scrollbar is clicked.         |
 | **minThumbSize**            | 20              | The minimum scrollbar thumb size in px.                              |
-| **sensorDebounceTime**      | 0               | Debounce interval for detecting changes via `ResizeObserver`.        |
+| **sensorThrottleTime**      | 0               | The throttle time used for detecting changes size changes.           |
 | **disableSensor**           | false           | Whether `ResizeObserver` is disabled.                                |
 | **disablePointerEvents**    | false           | Disable scrollbar track / thumb click and drag actions.              |
 | **scrollTimelinePolyfill**  | _link to script_ | Path to [scroll timeline polyfill](https://github.com/flackr/scroll-timeline) script. |
