@@ -38,9 +38,9 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 | **[track]**                    | `vertical`      | Directions to track `horizontal`, `vertical`, `all`.                |
 | **[position]**                 | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`.|
 | **[visibility]**               | `native`        | Scrollbar visibility `native`, `hover`, `always`.                   |
-| **[appearance]**               | `compact`       | Scrollbar appearance `standard`, `compact`.                         |
-| **[trackClass]**               | *null*          | Add custom class to scrollbars' tracks.                             |
-| **[thumbClass]**               | *null*          | Add custom class to scrollbars' thumbnails.                         |
+| **[appearance]**               | `standard`      | Scrollbar appearance `standard`, `compact`.                         |
+| **[trackClass]**               | *null*          | Add a class to scrollbars' tracks.                                  |
+| **[thumbClass]**               | *null*          | Add a class to scrollbars' thumbnails.                              |
 | **[trackClickDuration]**       | 50              | The smooth scroll step duration when a scrollbar is clicked.        |
 | **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
 | **[sensorDebounceTime]**       | 0               | Debounce time used for detecting changes size changes.              |
