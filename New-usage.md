@@ -43,7 +43,7 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
 | **[thumbClass]**               | *null*          | Add a class to scrollbars' thumbnails.                              |
 | **[trackClickDuration]**       | 50              | The smooth scroll step duration when a scrollbar is clicked.        |
 | **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
-| **[sensorDebounceTime]**       | 0               | Debounce time used for detecting changes size changes.              |
+| **[sensorThrottleTime]**       | 0               | The throttle time used for detecting changes size changes.          |
 | **[disableSensor]**            | false           | Whether `ResizeObserver` is disabled.                               |
 | **[disablePointerEvents]**     | false           | Enable/disable the scrollbar track clicked and thumb dragged events.|
 | **(onInit)**                   | -               | Output that emits when the scrollbar component is initialized.      |
