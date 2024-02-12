@@ -1,4 +1,4 @@
-The following a test result from Chrome dev tools, scrolling the scrollbar component for 5 seconds in version 14 vs version 13.
+The following are test results from Chrome dev tools, scrolling the scrollbar component for 5 seconds in version 14 vs version 13.
 
 ## Scrolling using the wheel / touchpad
 
