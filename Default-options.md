@@ -21,7 +21,7 @@ export const appConfig: ApplicationConfig = {
 
 | Name                        | Default value   | Description                                                          |
 | --------------------------- | --------------- | -------------------------------------------------------------------- |
-| **track**                   | `vertical`      | Directions to track `horizontal`, `vertical`, `all`.                 |
+| **track**                   | `all`           | Directions to track `horizontal`, `vertical`, `all`.                 |
 | **position**                | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`. |
 | **visibility**              | `native`        | Scrollbar visibility `native`, `hover`, `always`.                    |
 | **appearance**              | `standard`      | Scrollbar appearance `standard`, `compact`.                          |
