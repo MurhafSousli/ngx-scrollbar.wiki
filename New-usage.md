@@ -1,7 +1,7 @@
 
 ## Installation
 
-Install with **npm**
+To install `ngx-scrollbar`, along with its dependency `@angular/cdk`, you can use **npm**:
 
 ```bash
 npm i ngx-scrollbar @angular/cdk
@@ -9,6 +9,7 @@ npm i ngx-scrollbar @angular/cdk
 
 ## Usage
 
+After installation, import `NgScrollbarModule` into your component imports:
 
 ```js
 import { NgScrollbarModule } from 'ngx-scrollbar';
@@ -22,6 +23,8 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
   ]
 })
 ```
+
+Then, in your component template, you can use the `<ng-scrollbar>` to wrap your content:
 
 ```html
 <ng-scrollbar>
