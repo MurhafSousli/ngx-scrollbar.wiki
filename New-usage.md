@@ -49,8 +49,8 @@ Then, in your component template, you can use the `<ng-scrollbar>` to wrap your 
 | **[sensorThrottleTime]**       | 0               | The throttle time used for detecting changes size changes.          |
 | **[disableSensor]**            | false           | Whether `ResizeObserver` is disabled.                               |
 | **[disablePointerEvents]**     | false           | Enable/disable the scrollbar track clicked and thumb dragged events.|
-| **(onInit)**                   | -               | Output that emits when the scrollbar component is initialized.      |
-| **(afterUpdate)**              | -               | Output that emits when the scrollbar component is updated.          |
+| **(afterInit)**                | -               | Output that emits after the scrollbar component is initialized.     |
+| **(afterUpdate)**              | -               | Output that emits after the scrollbar component is updated.         |
 | **scrollTo(options)**          |                 | Scroll function that returns a promise that resolves when scroll is reached. |
 | **scrollToElement(target, options?)** | -        | Scroll function that returns a promise that resolves when scroll is reached. |
 
