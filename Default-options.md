@@ -2,7 +2,7 @@ To customize the scrollbars across the app, you can use the `NG_SCROLLBAR_OPTION
 
 ```ts
 import { ApplicationConfig } from '@angular/core';
-import { NG_SCROLLBAR_OPTIONS, NgScrollbarOptions} from 'ngx-scrollbar';
+import { NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -11,7 +11,7 @@ export const appConfig: ApplicationConfig = {
       useValue: {
         visibility: 'hover',
         appearance: 'compact'
-      } as NgScrollbarOptions
+      }
     }
   ]
 };
