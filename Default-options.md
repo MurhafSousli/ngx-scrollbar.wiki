@@ -1,4 +1,4 @@
-To set global options for all scrollbar components across the app, you can use the `NG_SCROLLBAR_OPTIONS` token. Here is an example:
+To customize the scrollbars across the app, you can use the `NG_SCROLLBAR_OPTIONS` token. Here is an example:
 
 ```ts
 import { ApplicationConfig } from '@angular/core';
