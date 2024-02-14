@@ -9,7 +9,8 @@ export const appConfig: ApplicationConfig = {
     {
       provide: NG_SCROLLBAR_OPTIONS,
       useValue: {
-        appearance: 'compact'
+        appearance: 'compact',
+        visibility: 'hover'
       } as NgScrollbarOptions
     }
   ]
