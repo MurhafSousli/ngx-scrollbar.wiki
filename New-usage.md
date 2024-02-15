@@ -48,7 +48,7 @@ Then, in your component template, you can use the `<ng-scrollbar>` to wrap your 
 | **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
 | **[sensorThrottleTime]**       | 0               | The throttle time used for detecting changes size changes.          |
 | **[disableSensor]**            | false           | Whether `ResizeObserver` is disabled.                               |
-| **[disableScrollInteraction]** | false           | A flag used to disable scrollbar interaction like dragging thumb and jumping by track click.|
+| **[disableInteraction]**       | false           | Disables scrollbar interaction like dragging thumb and jumping by track click.|
 | **(afterInit)**                | -               | Output that emits after the scrollbar component is initialized.     |
 | **(afterUpdate)**              | -               | Output that emits after the scrollbar component is updated.         |
 | **scrollTo(options)**          |                 | Scroll function that returns a promise that resolves when scroll is reached. |
