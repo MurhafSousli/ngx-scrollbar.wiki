@@ -32,6 +32,6 @@ export const appConfig: ApplicationConfig = {
 | **minThumbSize**            | 20              | The minimum scrollbar thumb size in px.                              |
 | **sensorThrottleTime**      | 0               | The throttle time used for detecting changes size changes.           |
 | **disableSensor**           | false           | Whether `ResizeObserver` is disabled.                                |
-| **disablePointerEvents**    | false           | Disable scrollbar track / thumb click and drag actions.              |
+| **disableInteraction**      | false           | Disables scrollbar interaction like dragging thumb and jumping by track click.|
 | **scrollTimelinePolyfill**  | _link to script_ | Path to [scroll timeline polyfill](https://github.com/flackr/scroll-timeline) script. |
 
