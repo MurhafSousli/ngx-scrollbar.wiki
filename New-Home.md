@@ -21,7 +21,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 
 ## Features
 
-- Extremely performant, see [comparing test results](https://github.com/MurhafSousli/ngx-scrollbar/wiki/Performance-analysis).
+- Exceptional performance, see [comparing test results](https://github.com/MurhafSousli/ngx-scrollbar/wiki/Performance-analysis).
 - Native scrolling mechanism.
 - Easily Customizable using CSS variables.
 - Easy integration with other libraries.
