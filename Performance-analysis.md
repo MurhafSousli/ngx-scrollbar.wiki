@@ -2,8 +2,6 @@ The following are test results from Chrome dev tools, scrolling for 5 seconds in
 
 ## Scrolling using the wheel / touchpad
 
-### Now
-
 Performance using CSS scroll-timeline feature:
 
 <p align="center">
@@ -12,8 +10,6 @@ Performance using CSS scroll-timeline feature:
 </p>
 
 ***
-
-### Then
 
 Performance using JS scroll event:
 
