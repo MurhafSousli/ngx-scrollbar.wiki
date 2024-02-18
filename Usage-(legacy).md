@@ -4,7 +4,7 @@
 Install with **npm**
 
 ```bash
-npm i ngx-scrollbar @angular/cdk
+npm i ngx-scrollbar@13 @angular/cdk
 ```
 
 ## Usage
