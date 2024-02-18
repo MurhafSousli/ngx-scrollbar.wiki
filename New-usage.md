@@ -5,7 +5,7 @@
 To install `ngx-scrollbar`, along with its dependency `@angular/cdk`, you can use **npm**:
 
 ```bash
-npm i ngx-scrollbar @angular/cdk
+npm i ngx-scrollbar@beta @angular/cdk
 ```
 
 ## Usage
