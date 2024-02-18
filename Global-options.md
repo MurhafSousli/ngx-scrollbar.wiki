@@ -65,9 +65,9 @@ type ScrollbarAppearance = 'native' | 'compact';
 ### ScrollbarVisibility 
 
 Determines when to show the scrollbar.
- - 'native': Scrollbar is visible when the viewport is scrollable, similar to native scrollbars.
- - 'hover': Scrollbars are hidden by default and become visible on scrolling or hovering.
- - 'visible': Scrollbars are always visible, even if the viewport is not scrollable.
+ - `native`: Scrollbar is visible when the viewport is scrollable, similar to native scrollbars.
+ - `hover`: Scrollbars are hidden by default and become visible on scrolling or hovering.
+ - `visible`: Scrollbars are always visible, even if the viewport is not scrollable.
 
 Defaults to 'native'.
 
@@ -78,10 +78,10 @@ type ScrollbarVisibility = 'native' | 'hover' | 'visible';
 ### ScrollbarPosition
 
 Sets the position of each scrollbar.
- - 'native': Uses the default position as in native scrollbars.
- - 'invertY': Inverts the vertical scrollbar position.
- - 'invertX': Inverts the horizontal scrollbar position.
- - 'invertAll': Inverts the positions of both vertical and horizontal scrollbars.
+ - `native`: Uses the default position as in native scrollbars.
+ - `invertY`: Inverts the vertical scrollbar position.
+ - `invertX`: Inverts the horizontal scrollbar position.
+ - `invertAll`: Inverts the positions of both vertical and horizontal scrollbars.
 
 Defaults to 'native'.
 
