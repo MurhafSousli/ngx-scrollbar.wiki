@@ -33,7 +33,6 @@ export const appConfig: ApplicationConfig = {
 | **sensorThrottleTime**      | 0               | The throttle time used for detecting changes size changes.           |
 | **disableSensor**           | false           | Whether `ResizeObserver` is disabled.                                |
 | **disableInteraction**      | false           | Disables scrollbar interaction like dragging thumb and jumping by track click.|
-| **scrollTimelinePolyfill**  | _link to script_ | Path to [scroll timeline polyfill](https://github.com/flackr/scroll-timeline) script. |
 
 ## Types aliases
 
