@@ -1,5 +1,3 @@
-## Global options usage 
-
 To override the default scrollbar options for all scrollbar components across the application, import the `provideScrollbarOptions` function in your providers, here is an example:
 
 ```ts
