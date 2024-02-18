@@ -1,5 +1,3 @@
-[Demo site for v14](https://ngx-scrollbar-next.netlify.app/)
-
 ## Installation
 
 To install `ngx-scrollbar`, along with its dependency `@angular/cdk`, you can use **npm**:
