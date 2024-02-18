@@ -1,4 +1,4 @@
-Latest documentation
+**Latest version (14)**
 
 - [Home](https://github.com/MurhafSousli/ngx-scrollbar/wiki)
 - [Usage](usage)
@@ -12,7 +12,7 @@ Addons:
 
 ***
 
-Older version (v13)
+**Older version (v13)**
 
 - [Usage](Usage-(legacy))
 - [Styling](Styling-(legacy))
