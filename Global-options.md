@@ -9,7 +9,7 @@ import { provideScrollbarOptions } from 'ngx-scrollbar';
 export const appConfig: ApplicationConfig = {
   providers: [
     provideScrollbarOptions({
-      visibility: 'visible',
+      visibility: 'hover',
       appearance: 'compact'
     })
   ]
