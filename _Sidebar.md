@@ -5,6 +5,11 @@ Latest documentation
 - [Styling](styling)
 - [Global Options](global-options)
 
+Addons:
+
+- [Integration](Integration)
+- [Smooth Scroll Functions](smooth-scroll-functions)
+
 ***
 
 Older version (v13)
@@ -17,11 +22,11 @@ Older version (v13)
 - [Updated Event](updated-event)
 - [Smooth Scroll Functions](smooth-scroll-functions)
 - [Performance tweak](Performance-tweak)
-- [Integration](integration)
-  - [Infinite Scroll](Integration#integrate-with-ngx-infinite-scroll)
-  - [CDK Scrollable](Integration#integrate-with-cdk-scrollable)
-  - [CDK Virtual Scroll](Integration#integrate-with-cdk-virtualscroll)
-  - [CDK Drag and Drop](Integration#integrate-with-cdk-drag-and-drop)
+- [Integration](Integration-(legacy))
+  - [Infinite Scroll](Integration-(legacy)#integrate-with-ngx-infinite-scroll)
+  - [CDK Scrollable](Integration-(legacy)#integrate-with-cdk-scrollable)
+  - [CDK Virtual Scroll](Integration-(legacy)#integrate-with-cdk-virtualscroll)
+  - [CDK Drag and Drop](Integration-(legacy)#integrate-with-cdk-drag-and-drop)
 - [Reached events](reached-events)
 
 ---
