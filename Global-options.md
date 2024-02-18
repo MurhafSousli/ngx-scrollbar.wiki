@@ -10,8 +10,7 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideScrollbarOptions({
       visibility: 'visible',
-      appearance: 'compact',
-      disableInteraction: true
+      appearance: 'compact'
     })
   ]
 };
