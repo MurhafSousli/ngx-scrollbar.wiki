@@ -58,7 +58,7 @@ Then, in your component template, you can use the `<ng-scrollbar>` to wrap your 
 
 ## Advanced usage: select a custom viewport element
 
-The `externalViewport` directve allows you to select another element as the viewport, you can select an external viewport using the `scrollViewport` directive or if the element is inaccessible from the template, you can pass its selector as the directive value `[externalViewport]=".my-custom-viewport"`.
+The `externalViewport` directve allows you to designate another element as the viewport, you can select an external viewport using the `scrollViewport` directive. if the element is inaccessible from the template, you can pass its selector as the directive value `[externalViewport]=".my-custom-viewport"`.
 
 
 ### Example of an external viewport using `scrollViewport` directive:
@@ -66,9 +66,7 @@ The `externalViewport` directve allows you to select another element as the view
 ```html
 <ng-scrollbar externalViewport>
   <div scrollViewport>
-    <div>
-       <!-- content goes here -->
-    </div>
+     <!-- content goes here -->
   </div>
 </ng-scrollbar>
 ```
@@ -79,15 +77,13 @@ The `externalViewport` directve allows you to select another element as the view
 ```html
 <ng-scrollbar externalViewport=".my-custom-viewport">
   <div class="my-custom-viewport">
-    <div>
-       <!-- content goes here -->
-    </div>
+     <!-- content goes here -->
   </div>
 </ng-scrollbar>
 ```
 
 
-The inner div that wraps the content is **crucial** for the scrollbar component to work properly. by default the first child element will be automatically assigned as the content wrapper element. however, optionally you can select a custom content wrapper using the input `[externalContentWrapper]`
+By default a content wrapper element will be created inside the viewport to hold its content. optionally, you can select a custom content wrapper using the input `[externalContentWrapper]`
 
 ```html
 <ng-scrollbar externalViewport=".my-custom-viewport"
@@ -100,12 +96,7 @@ The inner div that wraps the content is **crucial** for the scrollbar component 
 </ng-scrollbar>
 ```
 
-This makes it possible to integrate the scrollbar with 3rd party library where the viewport / content wrapper elements are inaccessible from the template.
-
-## Options
-
-> You can set global options for all scrollbars across your app, see the [global options](global-options) chapter.
-
+This capability enables integration of the scrollbar with 3rd-party libraries where the viewport or content wrapper elements are inaccessible from the template.
 
 
 ### NgScrollbarExt API
