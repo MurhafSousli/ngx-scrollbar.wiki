@@ -1,4 +1,4 @@
-## Integrate with Material Select
+## Material Select
 
 ```html
 <mat-select>
@@ -10,7 +10,7 @@
 </mat-select>
 ```
 
-## Integrate with CDK Scroll viewport
+## CDK Virtual Scroll
 
 ```html
 <ng-scrollbar externalViewport cdkVirtualScrollViewport>
@@ -22,8 +22,34 @@
 </ng-scrollbar>
 ```
 
-## Integrate with CDK drag & drop
+## Integrate with ngx-datatable
 
-```ts
+```html
+<ng-scrollbar externalViewport="datatable-body"
+              externalContentWrapper="datatable-selection"
+              asyncDetection>
+  <ngx-datatable class="material"
+                 style="height: 400px"
+                 [rows]="rows"
+                 [columnMode]="columnMode"
+                 [rowHeight]="50"
+                 [scrollbarV]="true">
+    <ngx-datatable-column name="Name"></ngx-datatable-column>
+  </ngx-datatable>
+</ng-scrollbar>
+```
 
+## Ag-grid
+
+```html
+<ng-scrollbar externalViewport=".ag-center-cols-viewport"
+              externalContentWrapper=".ag-center-cols-container"
+              asyncDetection>
+  <ag-grid-angular
+    style="height: 300px;"
+    class="ag-theme-quartz"
+    [rowData]="rowData"
+    [columnDefs]="colDefs"
+    [pagination]="true"/>
+</ng-scrollbar>
 ```
