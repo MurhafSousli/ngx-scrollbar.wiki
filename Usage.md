@@ -57,10 +57,9 @@ Then, in your component template, you can use the `<ng-scrollbar>` to wrap your 
 
 ## Advanced usage: select a custom viewport element
 
-The `externalViewport` directve allows you to designate another element as the viewport, you can select an external viewport using the `scrollViewport` directive. if the element is inaccessible from the template, you can pass its selector as the directive value `[externalViewport]=".my-custom-viewport"`.
+The `externalViewport` directve allows you to designate another element as the viewport, you can select an external viewport using the `scrollViewport` directive.
 
-
-### Example of an external viewport using `scrollViewport` directive:
+#### Example of an external viewport using `scrollViewport` directive:
 
 ```html
 <ng-scrollbar externalViewport>
@@ -70,7 +69,9 @@ The `externalViewport` directve allows you to designate another element as the v
 </ng-scrollbar>
 ```
 
-### Example of an external viewport by passing a selector to `externalViewport` directive:
+If viewport element is inaccessible from the template, you can pass its selector as the directive value `[externalViewport]=".my-custom-viewport"`.
+
+#### Viewport selector:
 
 
 ```html
