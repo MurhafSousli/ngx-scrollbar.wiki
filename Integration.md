@@ -22,7 +22,7 @@
 </ng-scrollbar>
 ```
 
-## Integrate with ngx-datatable
+## ngx-datatable table
 
 ```html
 <ng-scrollbar externalViewport="datatable-body"
@@ -39,7 +39,7 @@
 </ng-scrollbar>
 ```
 
-## Ag-grid
+## Ag-grid table
 
 ```html
 <ng-scrollbar externalViewport=".ag-center-cols-viewport"
@@ -50,5 +50,60 @@
                    [rowData]="rowData"
                    [columnDefs]="colDefs"
                    [pagination]="true"/>
+</ng-scrollbar>
+```
+
+## PrimeNg Table
+
+```html
+<ng-scrollbar externalViewport=".p-scroller"
+              externalContentWrapper=".p-datatable-scrollable-table"
+              asyncDetection>
+  <p-table [columns]="cols"
+           [value]="cars"
+           [scrollable]="true"
+           scrollHeight="250px"
+           [virtualScroll]="true"
+           [virtualScrollItemSize]="46">
+    <ng-template pTemplate="header"
+                 let-columns>
+      <tr>
+        <th *ngFor="let col of columns" style="width: 25%;">
+          {{ col.header }}
+        </th>
+      </tr>
+    </ng-template>
+    <ng-template pTemplate="body"
+                 let-rowData
+                 let-columns="columns">
+      <tr style="height:46px">
+        <td *ngFor="let col of columns">
+          {{ rowData[col.field] }}
+        </td>
+      </tr>
+    </ng-template>
+  </p-table>
+</ng-scrollbar>
+```
+
+## PrimeNg Scroller
+
+```html
+<ng-scrollbar externalViewport=".p-scroller"
+              externalContentWrapper=".p-scroller-content"
+              externalSpacer=".p-scroller-spacer"
+              appearance="compact"
+              asyncDetection>
+  <p-scroller [items]="cars"
+              [itemSize]="50"
+              scrollHeight="200px"
+              styleClass="border-1 surface-border"
+              [style]="{'width': '200px', 'height': '200px'}">
+    <ng-template pTemplate="item" let-item>
+      <div class="item">
+        {{ item.vin }}
+      </div>
+    </ng-template>
+  </p-scroller>
 </ng-scrollbar>
 ```
