@@ -1,10 +1,10 @@
 ## Material Select
 
-In case of integrating with Material select, we cannot wrap the control like the other integration examples and assign an external viewport because the dropdown menu is actually a CDK popup panel which isn't a child of the component.
+When integrating with Material select, it's important to note that unlike other integration examples, you can't simply wrap the control and assign an external viewport due to the nature of the dropdown menu being a CDK popup panel, which isn't directly nested within the component.
 
-However, the content can be wrapped with the scrollbar component, then you can use the addon directive `matSelectViewport`, this directive scrolls to the selected items as soon as the dropdown opens.
+However, you can still achieve the desired functionality by wrapping the content with a scrollbar component and utilizing the `matSelectViewport` addon directive. This directive ensures that the selected item is scrolled to as soon as the dropdown opens.
 
-Here is an example:
+Here's how you can implement it:
 
 ```html
 <mat-select>
