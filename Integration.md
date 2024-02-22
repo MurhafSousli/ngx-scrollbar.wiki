@@ -34,7 +34,7 @@
                  [columnMode]="columnMode"
                  [rowHeight]="50"
                  [scrollbarV]="true">
-    <ngx-datatable-column name="Name"></ngx-datatable-column>
+    <ngx-datatable-column name="Name"/>
   </ngx-datatable>
 </ng-scrollbar>
 ```
@@ -45,11 +45,10 @@
 <ng-scrollbar externalViewport=".ag-center-cols-viewport"
               externalContentWrapper=".ag-center-cols-container"
               asyncDetection>
-  <ag-grid-angular
-    style="height: 300px;"
-    class="ag-theme-quartz"
-    [rowData]="rowData"
-    [columnDefs]="colDefs"
-    [pagination]="true"/>
+  <ag-grid-angular style="height: 300px;"
+                   class="ag-theme-quartz"
+                   [rowData]="rowData"
+                   [columnDefs]="colDefs"
+                   [pagination]="true"/>
 </ng-scrollbar>
 ```
