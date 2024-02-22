@@ -1,5 +1,11 @@
 ## Material Select
 
+In case of integrating with Material select, we cannot wrap the control like the other integration examples and assign an external viewport because the dropdown menu is actually a CDK popup panel which isn't a child of the component.
+
+However, the content can be wrapped with the scrollbar component, then you can use the addon directive `matSelectViewport`, this directive scrolls to the selected items as soon as the dropdown opens.
+
+Here is an example:
+
 ```html
 <mat-select>
   <ng-scrollbar matSelectViewport>
