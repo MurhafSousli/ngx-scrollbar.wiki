@@ -1,4 +1,4 @@
-**Latest version (14)**
+**Latest version (v14)**
 
 - [Home](https://github.com/MurhafSousli/ngx-scrollbar/wiki)
 - [Usage](usage)
