@@ -1,6 +1,6 @@
 Customize the following CSS variables to tailor the appearance of your scrollbar
 
-```scss
+```css
 // Adjust the border radius of the scrollbar track
 --custom-scrollbar-border-radius: 0px;
 
