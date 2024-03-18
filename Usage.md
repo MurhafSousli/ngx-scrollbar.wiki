@@ -43,6 +43,8 @@ Then, in your component template, you can use the `<ng-scrollbar>` to wrap your 
 | **[appearance]**               | `standard`      | Scrollbar appearance `standard`, `compact`.                         |
 | **[trackClass]**               | *null*          | Add a class to scrollbars' tracks.                                  |
 | **[thumbClass]**               | *null*          | Add a class to scrollbars' thumbnails.                              |
+| **[buttonClass]**              | *null*          | Add a class to scrollbar button elements.                           |
+| **[buttons]**                  | false           | Show scrollbar buttons.                                             |
 | **[trackClickDuration]**       | 50              | The smooth scroll step duration when a scrollbar is clicked.        |
 | **[minThumbSize]**             | 20              | The minimum scrollbar thumb size in px.                             |
 | **[sensorThrottleTime]**       | 0               | The throttle time used for detecting changes size changes.          |
