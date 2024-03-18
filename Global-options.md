@@ -25,6 +25,8 @@ export const appConfig: ApplicationConfig = {
 | **appearance**              | `native`        | Scrollbar appearance `native`, `compact`.                            |
 | **trackClass**              | *null*          | Add a class to scrollbar track elements.                             |
 | **thumbClass**              | *null*          | Add a class to scrollbar thumbnail elements.                         |
+| **buttonClass**             | *null*          | Add a class to scrollbar button elements.                            |
+| **buttons**                 | false           | Show scrollbar buttons.                                              |
 | **trackClickDuration**      | 50              | The smooth scroll step duration when a scrollbar is clicked.         |
 | **minThumbSize**            | 20              | The minimum scrollbar thumb size in px.                              |
 | **sensorThrottleTime**      | 0               | The throttle time used for detecting changes size changes.           |
