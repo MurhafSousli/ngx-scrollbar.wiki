@@ -16,9 +16,6 @@ Customize the following CSS variables to tailor the appearance of your scrollbar
 // Define the color of the scrollbar track
 --scrollbar-track-color: transparent;
 
-// Customize the transition effect for the scrollbar track
---scrollbar-track-transition: none;
-
 // Define the color of the scrollbar thumb
 --scrollbar-thumb-color: rgb(0 0 0 / 20%);
 
