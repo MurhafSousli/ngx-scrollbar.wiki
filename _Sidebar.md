@@ -4,11 +4,11 @@
 - [Usage](usage)
 - [Styling](styling)
 - [Global Options](global-options)
+- [Smooth Scroll Functions](smooth-scroll-functions)
 
 Addons:
 
 - [Integration](Integration)
-- [Smooth Scroll Functions](smooth-scroll-functions)
 
 ***
 
