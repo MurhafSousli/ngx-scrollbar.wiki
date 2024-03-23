@@ -33,6 +33,7 @@ Custom overlay-scrollbars with native scrolling mechanism for Angular.
 
 - Smooth scroll functionality.
 - Scroll reached events.
+- Scroll dropped events.
 - **MatSelect** integration.
 - **CdkVirtualScroll** integration.
 
