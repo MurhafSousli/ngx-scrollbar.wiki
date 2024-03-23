@@ -37,7 +37,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 ### Scroll to top directly from the template
 
 ```html
-<ng-scrollbar #scrollbarRef>
+<ng-scrollbar #scrollbarRef="ngScrollbar">
   <!-- Content -->
 </ng-scrollbar>
 
@@ -47,7 +47,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 ### Scroll to a specific element by a selector
 
 ```html
-<ng-scrollbar #scrollable>
+<ng-scrollbar #scrollable="ngScrollbar">
   <div id="..."></div>
   <div id="..."></div>
   <div id="..."></div>
@@ -63,7 +63,7 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 ### Scroll to a specific element by element reference
 
 ```html
-<ng-scrollbar #scrollable>
+<ng-scrollbar>
   <div #intro></div>
   <div #title></div>
   <div #body></div>
