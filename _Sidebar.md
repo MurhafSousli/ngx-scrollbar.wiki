@@ -14,6 +14,7 @@ Addons:
 
 **Older version (v13)**
 
+- [Demo for v13](https://ngx-scrollbar-v13.netlify.app/)
 - [Usage](Usage-(legacy))
 - [Styling](Styling-(legacy))
 - [Global Options](Global-Options-(legacy))
