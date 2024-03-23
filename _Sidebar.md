@@ -20,7 +20,7 @@ Addons:
 - [Pointer Events](pointer-events)
 - [Scroll Event](scroll-event)
 - [Updated Event](updated-event)
-- [Smooth Scroll Functions](smooth-scroll-functions)
+- [Smooth Scroll Functions](Smooth-scroll-functions-(legacy))
 - [Performance tweak](Performance-tweak)
 - [Integration](Integration-(legacy))
   - [Infinite Scroll](Integration-(legacy)#integrate-with-ngx-infinite-scroll)
