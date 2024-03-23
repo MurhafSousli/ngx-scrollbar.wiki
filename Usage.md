@@ -52,8 +52,9 @@ Then, in your component template, you can use the `<ng-scrollbar>` to wrap your 
 | **[disableInteraction]**       | false           | Disables scrollbar interaction like dragging thumb and jumping by track click.|
 | **(afterInit)**                | -               | Output that emits after the scrollbar component is initialized.     |
 | **(afterUpdate)**              | -               | Output that emits after the scrollbar component is updated.         |
+| **update()**                   |                 | Trigger a re-calculation to update the scrollbar.                   |
 | **scrollTo(options)**          |                 | Scroll function that returns a promise that resolves when scroll is reached. |
-| **scrollToElement(target, options?)** | -        | Scroll function that returns a promise that resolves when scroll is reached. |
+| **scrollToElement(target, options?)** |          | Scroll function that returns a promise that resolves when scroll is reached. |
 
 ---
 
