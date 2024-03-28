@@ -35,7 +35,7 @@ In your template
 </ng-scrollbar>
 ```
 
-- Try it online using this [stackblitz example](https://stackblitz.com/edit/ngx-scrollbar)
+- Try it online using this [ngx-scrollbar v13 stackblitz example](https://stackblitz.com/edit/ngx-scrollbar-v13)
 
 If you need to get hold of the scrollable element of the component, you can add a child element and then assign it with `scrollViewport` directive
 
