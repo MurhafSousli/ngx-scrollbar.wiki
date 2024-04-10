@@ -37,7 +37,7 @@ Then, in your component template, you can use the `<ng-scrollbar>` to wrap your 
 
 | Name                           | Default value   | Description                                                         |
 | ------------------------------ | --------------- | ------------------------------------------------------------------- |
-| **[track]**                    | `vertical`      | Directions to track `horizontal`, `vertical`, `all`.                |
+| **[orientation]**              | `auto`          | Directions to track `horizontal`, `vertical`, `auto`.               |
 | **[position]**                 | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`.|
 | **[visibility]**               | `native`        | Scrollbar visibility `native`, `hover`, `always`.                   |
 | **[appearance]**               | `standard`      | Scrollbar appearance `standard`, `compact`.                         |
