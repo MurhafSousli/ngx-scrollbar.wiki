@@ -19,7 +19,7 @@ export const appConfig: ApplicationConfig = {
 
 | Name                        | Default value   | Description                                                          |
 | --------------------------- | --------------- | -------------------------------------------------------------------- |
-| **orientation**             | `auto`          | the scroll axis of the viewport `auto`, `horizontal`, `vertical`.    |
+| **orientation**             | `auto`          | The scroll axis of the viewport `auto`, `horizontal`, `vertical`.    |
 | **position**                | `native`        | Invert scrollbar position `native`,`invertX`,`invertY`, `invertAll`. |
 | **visibility**              | `native`        | Scrollbar visibility `native`, `hover`, `always`.                    |
 | **appearance**              | `native`        | Scrollbar appearance `native`, `compact`.                            |
