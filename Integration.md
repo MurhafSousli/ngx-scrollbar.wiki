@@ -45,7 +45,7 @@ mat-dialog-content.mat-mdc-dialog-content {
   flex: 1;
 }
 
-// Make a content wrapper padding to a content wrapper inside the scrollbar
+// Add the padding to the content wrapper inside the scrollbar
 .content-wrapper {
   padding: var(--mat-dialog-with-actions-content-padding, 20px 24px);
 }
