@@ -16,6 +16,43 @@ Here's how you can implement it:
 </mat-select>
 ```
 
+## Material Dialog
+
+In a Material dialog, `the mat-dialog-content` component serves as the scrollable element with default padding.
+
+To integrate a scrollbar, we ensure it doesn't exceed the mat-dialog-content height and remove the padding styles. Then, we apply padding to a content wrapper inside our scrollbar component.
+
+```html
+<h2 mat-dialog-title>Dialog Title</h2>
+
+<mat-dialog-content class="mat-typography">
+  <ng-scrollbar appearance="compact">
+    <div class="content-wrapper">
+      <!-- CONTENT -->
+    </div>
+  <ng-scrollbar>
+</mat-dialog-content>
+```
+
+```css
+mat-dialog-content.mat-mdc-dialog-content {
+  display: flex;
+  flex-direction: column;
+  padding: 0 !important;
+}
+
+.ng-scrollbar {
+  flex: 1;
+}
+
+// Make a content wrapper padding to a content wrapper inside the scrollbar
+.content-wrapper {
+  padding: var(--mat-dialog-with-actions-content-padding, 20px 24px);
+}
+```
+
+Here is an [integration with material dialog example](https://stackblitz.com/edit/ngx-scrollbar-tkzscf?file=package.json)
+
 ## CDK Virtual Scroll
 
 ```html
