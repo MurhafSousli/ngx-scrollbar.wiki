@@ -18,9 +18,9 @@ Here's how you can implement it:
 
 ## Material Dialog
 
-In a Material dialog, `the mat-dialog-content` component serves as the scrollable element with default padding.
+In a Material dialog, the `mat-dialog-content` component serves as the scrollable element with default padding.
 
-To integrate a scrollbar, we ensure it doesn't exceed the mat-dialog-content height and remove the padding styles. Then, we apply padding to a content wrapper inside our scrollbar component.
+To integrate a scrollbar, we ensure it doesn't exceed the `mat-dialog-content` height and remove the padding styles. Then, we apply padding to a content wrapper inside our scrollbar component.
 
 ```html
 <h2 mat-dialog-title>Dialog Title</h2>
