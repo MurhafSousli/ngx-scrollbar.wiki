@@ -5,7 +5,7 @@
 - [Styling](styling)
 - [Global Options](global-options)
 - [Smooth Scroll Functions](smooth-scroll-functions)
-- [Scroll Timeline Polyfill](https://github.com/MurhafSousli/ngx-scrollbar/wiki/Scroll-timeline-polyfill)
+- [Scroll Timeline Polyfill](Scroll-timeline-polyfill)
 
 Addons:
 
