@@ -9,6 +9,7 @@
 
 Addons:
 
+- [Reached & Dropped Events](Reached-&-Dropped-Events)
 - [Integration](Integration)
 
 ***
@@ -29,7 +30,7 @@ Addons:
   - [CDK Scrollable](Integration-(legacy)#integrate-with-cdk-scrollable)
   - [CDK Virtual Scroll](Integration-(legacy)#integrate-with-cdk-virtualscroll)
   - [CDK Drag and Drop](Integration-(legacy)#integrate-with-cdk-drag-and-drop)
-- [Reached events](reached-events)
+- [Reached events](reached-events-(legacy))
 
 ---
 
