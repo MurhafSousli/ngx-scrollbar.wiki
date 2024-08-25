@@ -77,10 +77,10 @@ export class ExampleComponent {
 
 | Name                        | Description                                                          |
 | --------------------------- | -------------------------------------------------------------------- |
-| **(droppedTop)**            | A stream that emits when scroll has reached the top.                 |
-| **(droppedBottom)**         | A stream that emits when scroll has reached the bottom.              |
-| **(droppedStart)**          | A stream that emits when scroll has reached the left (right in RTL)  |
-| **(droppedEnd)**            | A stream that emits when scroll has reached the right (left in RTL)  |
+| **(droppedTop)**            | A stream that emits when scroll has dropped the top.                 |
+| **(droppedBottom)**         | A stream that emits when scroll has dropped the bottom.              |
+| **(droppedStart)**          | A stream that emits when scroll has dropped the left (right in RTL)  |
+| **(droppedEnd)**            | A stream that emits when scroll has dropped the right (left in RTL)  |
 | **[droppedOffset]**         | Dropped offset, default 0                                            |
 | **[droppedTopOffset]**      | Dropped top offset, falls back to `droppedOffset` value              |
 | **[droppedBottomOffset]**   | Dropped bottom offset, falls back to `droppedOffset` value           |
