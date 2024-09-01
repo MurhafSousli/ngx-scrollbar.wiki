@@ -22,7 +22,7 @@ The `NgScrollReached` directive can be used by selecting one or more of the foll
       ...
     </ng-scrollbar>
   `,
-  imports: [NgScrollbar, NgScrollDropped],
+  imports: [NgScrollbar, NgScrollReached],
 })
 export class ExampleComponent {
 }
