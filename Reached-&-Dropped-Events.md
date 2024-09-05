@@ -14,6 +14,9 @@ The `NgScrollReached` directive can be used by selecting one or more of the foll
 **Example**
 
 ```ts
+import { NgScrollbar } from 'ngx-scrollbar';
+import { NgScrollReached } from 'ngx-scrollbar/reached-event';
+
 @Component({
   standalone: true,
   selector: 'example-component',
@@ -59,6 +62,9 @@ The `NgScrollDropped` directive can be used by selecting one or more of the foll
 **Example**
 
 ```ts
+import { NgScrollbar } from 'ngx-scrollbar';
+import { NgScrollDropped } from 'ngx-scrollbar/reached-event';
+
 @Component({
   standalone: true,
   selector: 'example-component',
