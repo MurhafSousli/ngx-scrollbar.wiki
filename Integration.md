@@ -150,3 +150,23 @@ Here is an [integration with material dialog example](https://stackblitz.com/edi
   </p-scroller>
 </ng-scrollbar>
 ```
+
+## Kendu UI Grid
+
+```html
+<ng-scrollbar externalViewport=".k-grid-content"
+              externalContentWrapper=".k-grid-table"
+              externalSpacer=".k-height-container">
+  <kendo-grid scrollable="virtual">
+    ...
+  </kendo-grid>
+</ng-scrollbar>
+```
+
+```css
+.k-height-container {
+  position: absolute !important;
+}
+```
+
+Here is a [Kendu UI grid example stackblitz](https://stackblitz.com/edit/angular-vgzffw-ldgsyr?file=src%2Fapp%2Fapp.component.ts,src%2Fstyles.css)
