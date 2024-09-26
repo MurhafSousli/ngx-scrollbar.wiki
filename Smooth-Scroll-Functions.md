@@ -103,9 +103,14 @@ export class AppComponent {
   @ViewChild(NgScrollbar, { static: true }) scrollable: NgScrollbar;
 
   constructor(router: Router) {
+export class AppComponent {
+
+  @ViewChild(NgScrollbar, { static: true }) scrollable: NgScrollbar;
+
+  constructor(router: Router) {
     router.events.pipe(
-      filter(event => event instanceof NavigationEnd)),
-      filter(() => !!this.scrollable)),
+      filter(event => event instanceof NavigationEnd),
+      filter(() => !!this.scrollable),
       tap((event: NavigationEnd) => this.scrollable.scrollTo({ top: 0, duration: 500 }))
     ).subscribe();
   }
