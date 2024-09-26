@@ -27,8 +27,8 @@ scrollable.scrollToElement(target: HTMLElement | ElementRef | string, options?)
 
 - **Element:** target HTMLElement, or ElementRef or the selector string.
 - **Options:**
+  - **Top:** Set top offset, default `null`.
   - **Left:** Set left offset, default `null`.
-  - **Right:** Set right offset, default `null`.
   - **Duration:** time to reach the position in milliseconds, default `null`.
   - **Easing:** Smooth scroll animation can be customized using the bezier-easing properties `{ x1, y1, x2, y2 }`.
 
